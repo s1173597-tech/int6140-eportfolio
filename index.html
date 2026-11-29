@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html data-page-node-id="2PxIfAeImlMvTGtTf40QM4" lang="zh-CN"><head data-page-node-id="gO1SdLtxunM5rhQDeNQyfh">
+<meta data-page-node-id="cR1hECDQNCXAUsfNc1799l" charset="UTF-8">
+<meta data-page-node-id="yTNbsDb6o7VBHvbsoB2JXa" name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-page-node-id="Us4JXZXmsXs6jaclh9qWzT" data-pnid-children="lcYz575I8Mssn911T3lNSO">与智能体共事｜INT6140 个人数字化反思作品集</title>
+<meta data-page-node-id="64Y9OTuT9n44Iq11eJmhiV" name="description" content="INT6140 工作与人力的未来趋势 · 个人 ePortfolio：Agentic AI 对高校教师（高等教育）的工作重塑、员工福祉机制设计与职业适应性战略">
+<style data-page-node-id="a243eGJXg9CAtsrkmQ9ePB" data-pnid-children="ZcJpvv1ucZnlqFdt5WzGVq">
+:root{
+  --ink:#16243a; --ink2:#3d4b60; --muted:#6b7789; --line:#dfe5ee;
+  --paper:#f6f8fc; --white:#ffffff; --brand:#23436e; --brand2:#3a6ea5;
+  --accent:#c2621f; --accent-soft:#fdf1e6; --teal:#0f766e; --teal-soft:#e8f5f2;
+  --shadow:0 2px 6px rgba(20,40,70,.05),0 12px 32px rgba(20,40,70,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased}
+a{color:var(--brand2);text-decoration:none;border-bottom:1px solid rgba(58,110,165,.35)}
+a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+
+/* ---------- 顶栏 ---------- */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(246,248,252,.9);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1060px;margin:0 auto;padding:0 28px;height:64px;display:flex;align-items:center;gap:22px}
+.brandmark{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:.02em;white-space:nowrap}
+.brandmark i{display:inline-block;width:26px;height:26px;border-radius:8px;background:var(--brand);
+  color:#fff;font-style:normal;font-size:13px;line-height:26px;text-align:center;flex:none}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{font-size:13.5px;color:var(--ink2);border:0;padding:7px 11px;border-radius:8px;white-space:nowrap;transition:.18s}
+.nav a:hover{background:#e9eef6;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0;transition:width .1s linear}
+
+/* ---------- Hero ---------- */
+.hero{background:linear-gradient(150deg,#1b3357 0%,#23436e 48%,#2f5c8f 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 68%);pointer-events:none}
+.hero-in{position:relative;z-index:1;padding:76px 0 70px}
+.kicker{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:#a9c4e4;margin:0 0 20px}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.18;margin:0 0 14px;font-weight:800;letter-spacing:.01em}
+.hero .sub{font-size:clamp(16px,2.1vw,20px);color:#d5e3f4;margin:0 0 30px;font-weight:400;line-height:1.7}
+.thesis{max-width:760px;font-size:17px;line-height:1.9;color:#fff;background:rgba(255,255,255,.10);
+  border-left:3px solid #f0a35c;padding:18px 22px;border-radius:0 10px 10px 0;margin:0 0 34px}
+.meta{display:flex;flex-wrap:wrap;gap:10px}
+.meta span{font-size:13px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.18);
+  padding:7px 13px;border-radius:999px;color:#e6effa}
+.scrollhint{margin-top:36px;font-size:13px;color:#9fbce0}
+
+/* ---------- 通用区块 ---------- */
+section{padding:66px 0 10px}
+.sec-head{margin-bottom:30px}
+.sec-tag{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.14em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:12px}
+.sec-tag b{display:inline-block;width:30px;height:2px;background:var(--accent)}
+h2{font-size:clamp(25px,3.2vw,34px);line-height:1.35;margin:0 0 12px;letter-spacing:.01em;font-weight:750}
+h3{font-size:20px;margin:38px 0 12px;line-height:1.5;font-weight:700;color:var(--brand)}
+h4{font-size:16.5px;margin:24px 0 8px;font-weight:700;color:var(--ink)}
+p{margin:0 0 15px;color:var(--ink2)}
+.lead{font-size:17.5px;color:var(--ink);line-height:1.9}
+strong{color:var(--ink);font-weight:700}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 28px;
+  box-shadow:var(--shadow);margin:22px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.mini{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px 21px}
+.mini .n{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.1em;margin-bottom:8px}
+.mini h4{margin:0 0 8px;font-size:16px}
+.mini p{font-size:14.5px;margin:0;line-height:1.8}
+.callout{border-left:4px solid var(--brand2);background:#eef3fa;border-radius:0 10px 10px 0;
+  padding:16px 20px;margin:22px 0;font-size:15px;color:var(--ink2)}
+.callout.teal{border-left-color:var(--teal);background:var(--teal-soft)}
+.callout.warm{border-left-color:var(--accent);background:var(--accent-soft)}
+.callout p:last-child{margin-bottom:0}
+.callout .lbl{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--brand);margin-bottom:6px}
+.ph{border:1.5px dashed #d98b45;background:#fff8f0;border-radius:10px;padding:13px 17px;margin:16px 0;
+  font-size:14.5px;color:#8a5318;line-height:1.8}
+.ph b{color:#b05a12}
+.ph-list{font-size:14px;color:#8a5318;margin:8px 0 0;padding-left:20px}
+.ph-list li{margin-bottom:5px}
+figure{margin:30px 0;background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:22px 24px 18px;box-shadow:var(--shadow)}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:13.5px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);
+  margin-top:16px;padding-top:12px}
+figcaption b{color:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink2);margin:2px 0 14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.tbl{width:100%;border-collapse:collapse;font-size:14.5px;margin:20px 0;background:#fff}
+.tbl th,.tbl td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top;line-height:1.75}
+.tbl th{background:#eef3fa;color:var(--brand);font-weight:700;font-size:14px}
+.tbl td{color:var(--ink2)}
+.tbl tr:nth-child(even) td{background:#fbfcfe}
+.num{color:var(--accent);font-weight:700}
+.ref{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:5px;background:#eef3fa;
+  color:var(--brand);margin-right:6px;font-weight:600}
+.tag.warn{background:#fdf0e3;color:#a75a14}
+.tag.ok{background:var(--teal-soft);color:var(--teal)}
+.pill{display:inline-block;background:var(--brand);color:#fff;font-size:12px;padding:3px 10px;
+  border-radius:999px;margin-right:8px;vertical-align:2px}
+
+/* ---------- 图表切换 ---------- */
+.tabs{display:flex;gap:8px;margin:0 0 16px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:13.5px;padding:7px 15px;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);border-radius:8px;cursor:pointer;transition:.16s}
+.tabs button:hover{border-color:var(--brand2);color:var(--brand)}
+.tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.pane{display:none}
+.pane.on{display:block}
+
+/* ---------- 附录 ---------- */
+.appendix{background:#eef2f8;border-top:1px solid var(--line);margin-top:70px;padding:56px 0 70px}
+.appendix h2{font-size:27px}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;color:var(--brand);font-size:15px}
+details p,details ul{font-size:14.5px;color:var(--ink2)}
+.reflist{font-size:13.5px;color:var(--ink2);line-height:1.85;padding-left:22px}
+.reflist li{margin-bottom:9px}
+footer{background:var(--ink);color:#aebdd0;padding:30px 0;font-size:13px;text-align:center}
+footer b{color:#fff}
+
+@media (max-width:820px){
+  .grid2,.grid3{grid-template-columns:1fr}
+  .topbar-in{height:auto;padding:10px 20px;flex-wrap:wrap;gap:8px}
+  .nav{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}
+  .hero-in{padding:54px 0 52px}
+  .wrap{padding:0 20px}
+  figure{padding:16px 14px 14px}
+  .card{padding:20px 18px}
+  section{padding:48px 0 8px}
+  .tbl{font-size:13px;display:block;overflow-x:auto;white-space:nowrap}
+}
+@media print{
+  :root{--paper:#fff}
+  body{font-size:11pt;background:#fff}
+  .topbar,.scrollhint,.tabs{display:none!important}
+  .hero{background:#23436e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero-in{padding:30px 0}
+  section{padding:22px 0 0;break-inside:auto}
+  .card,figure,.mini,.callout,.ph{box-shadow:none;break-inside:avoid}
+  figure{break-inside:avoid}
+  h2,h3{break-after:avoid}
+  .pane{display:none!important}
+  #radar-c{display:inline!important}
+  details{break-inside:avoid}
+  details>*{display:block}
+  a{color:var(--brand);border:0}
+  .appendix{background:#fff;border-top:1px solid #ccc}
+  footer{background:#fff;color:#555;border-top:1px solid #ccc}
+}
+svg .pane.on{display:inline}
+.pane.on{display:block}
+
+@page{size:A4;margin:13mm 12mm}
+@media print{
+  .tbl{display:table!important;white-space:normal!important;overflow:visible!important;font-size:9pt!important}
+  .tbl th,.tbl td{padding:5px 7px!important;line-height:1.5!important}
+  .grid2,.grid3{grid-template-columns:1fr 1fr!important}
+  figure,.card,.mini{box-shadow:none!important}
+  .mini{break-inside:avoid}
+}
+
+section,figure,h2,h3,.appendix h3{scroll-margin-top:78px}
+
+@media print{
+  .appendix .card{break-inside:auto}
+  .appendix .card>h3,.appendix .card h4{break-after:avoid}
+  .tbl tr{break-inside:avoid}
+  .tbl thead{break-after:avoid}
+  details{break-inside:auto}
+}
+</style>
+</head>
+<body data-page-node-id="U4q1OC7ThUKRZ1YshDE9Ry">
+
+<div data-page-node-id="xZGgSE07BywJJjN7Q5kwxF" class="topbar">
+  <div data-page-node-id="fEDx3ERBgCWsskGk8Yi6gs" class="topbar-in">
+    <div data-page-node-id="wYENAxN9t81q4eF8WDpN6O" class="brandmark"><i data-page-node-id="nzeQtsIk0vLbHJe3AXJhXV">AI</i><span data-page-node-id="tTGW3Tf7tql873gG9zNKpg">与智能体共事</span></div>
+    <nav data-page-node-id="teG3kSuZT7A8lYsKkLTf9e" class="nav" id="nav">
+      <a data-page-node-id="KXEcpnIvHDbMN5244OKUBi" href="#intro">导言</a>
+      <a data-page-node-id="p1C0kD4J715SOORlFSc9bd" href="#m1">01 职业画像</a>
+      <a data-page-node-id="LDIlxn2FDQHemjK4zL22PL" href="#m2">02 技术重塑</a>
+      <a data-page-node-id="zyWUGXiOxZw39uR9gRFVVD" href="#m3">03 福祉设计</a>
+      <a data-page-node-id="O3OdMhciDA3ASDnCRFtV4l" href="#m4">04 反思与路线图</a>
+      <a data-page-node-id="ylLnyOTILAyxT27PgpwPsZ" href="#appendix">附录 · 声明</a>
+    </nav>
+    <div data-page-node-id="NFo2DHGzWvV0VIBdI5Y5D9" class="progress" id="progress"></div>
+  </div>
+</div>
+
+<header data-page-node-id="UU4HvYSodTSGVUSM1VDwHN" class="hero">
+  <div data-page-node-id="yrvJ4paTCUFQuQ3cNmL2qL" class="wrap hero-in">
+    
+    <h1 data-page-node-id="focaEUFZT19BLCl77oXTfY">与智能体共事</h1>
+    <p data-page-node-id="RcArZlEbQKgwbZ64xCD7TJ" class="sub">一个未来工作者的反思作品集<br data-page-node-id="7UVNAMxubXgx9wr4CeUeG7">Agentic AI 如何重塑高校教师，以及我们该为「人」留下什么</p>
+    <div data-page-node-id="4hVWvx3Vmstcrig8PDDM5m" class="thesis">当执行层被自动化，真正稀缺的不是产出，而是<strong data-page-node-id="wQS0iNaa7XYLMKLfdMGS2p" style="color:#ffd9a8">判断力</strong>——以及让判断力得以生长的制度。</div>
+    <div data-page-node-id="zIeWHpQ5872hcYfOjoFOl3" class="meta">
+      
+      
+      
+      
+    </div>
+    
+  </div>
+</header>
+
+<main data-page-node-id="2FV4r2DuKIFIk752V7dlJO" class="wrap">
+  <!-- ============ 导言 ============ -->
+  <section data-page-node-id="bTBDgv2Tzy9ooKPTn1jsFp" id="intro">
+    <div data-page-node-id="LG25lI93vOHPrnefes0AyP" class="sec-head">
+      <div data-page-node-id="xVAinI2WWMOKkWQqUkRtlY" class="sec-tag"><b data-page-node-id="b47m55dyHndZ3ClnTQzLwI"></b>导言 · 一条因果链</div>
+      <h2 data-page-node-id="Fz2HadeKQGIGJn3no0YLO0">不是四块并列的作业，是一次推演</h2>
+      <p data-page-node-id="HN01cx60LU2qFsKJeGGk5O" class="lead">本作品集以「智能体工作流（Agentic AI）进入<strong data-page-node-id="tT2yXWBd1StY5rgj4XCyg2">高校课程的作业闭环</strong>」为切口，沿因果链展开：授权边界扩大 → 执行链改写 → 训练层消失 → 核查负荷 → 机制设计 → 个人职业战略。</p>
+      
+    </div>
+    <figure data-page-node-id="E2lFxgLtjYWCdTSqdhsy5j">
+    <div data-page-node-id="BBEwjsb7RkRmRT4TVFrNoZ" class="legend"><span data-page-node-id="OBGKwexp2NRvFcFrCFMExX"><i data-page-node-id="fAQD4ksDGuFhdrnsuz3aXj" style="background:#23436e"></i>技术层</span><span data-page-node-id="E5oasFAIpOWWAAfbcHdIJ0"><i data-page-node-id="Xyu9veUDzNe2vhMOyjtDDo" style="background:#3a6ea5"></i>组织层</span><span data-page-node-id="je2jnPjsnwXJmYLLT7Q6oH"><i data-page-node-id="Hs39EzQVfFzYYfZ3dohFo9" style="background:#c2621f"></i>人的处境</span><span data-page-node-id="kJOcRrKR8go8NFFQDARFRd"><i data-page-node-id="1pbgyuCmDQc7uuGieCbDuQ" style="background:#0f766e"></i>设计回应</span></div>
+    <svg data-page-node-id="6xua4Wfb5sbaEgY8a6AzPa" viewBox="0 0 1000 176" role="img" aria-label="全站逻辑链：技术重塑到个人战略的五阶段因果链">
+      <defs data-page-node-id="HqAsntIVJmc8HfJAGfvEuT"><marker data-page-node-id="e2qmbYfAId2xzVFnSakWXq" id="ar1" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path data-page-node-id="H3P3fCpeA2yyxjJ8I7clnJ" d="M0,0 L9,4.5 L0,9 z" fill="#9aa9bd"></path></marker></defs>
+      <g data-page-node-id="4Awgp0gFwa1AFd4kSj0vFv" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <rect data-page-node-id="wimMYwEHHqBNCT7LYJBlaz" x="8" y="40" width="168" height="86" rx="12" fill="#eef3fa" stroke="#23436e" stroke-width="1.6"></rect>
+        <text data-page-node-id="4sDNeYGkA8btYDAfquoQaK" x="92" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#23436e">技术能力跃迁</text>
+        <text data-page-node-id="bGvnDvKu4nfIjqQ3ChbJge" x="92" y="93" text-anchor="middle" font-size="12" fill="#4b5c72">从响应到行动</text>
+        <text data-page-node-id="AZMJdHu6hvPBQIv14doI3r" x="92" y="112" text-anchor="middle" font-size="12" fill="#4b5c72">授权边界扩大</text>
+        <line data-page-node-id="lQwifDEjBDKmeg6gj7z4I3" x1="180" y1="83" x2="204" y2="83" stroke="#9aa9bd" stroke-width="1.8" marker-end="url(#ar1)"></line>
+
+        <rect data-page-node-id="3bZrNnD2w26acDdE735k5X" x="210" y="40" width="168" height="86" rx="12" fill="#eef3fa" stroke="#3a6ea5" stroke-width="1.6"></rect>
+        <text data-page-node-id="TdyLpdp0eLaIO0zjuqpSzz" x="294" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#23436e">流程与阶梯重构</text>
+        <text data-page-node-id="zCttRVbUCFjEvMTwnZeDhI" x="294" y="93" text-anchor="middle" font-size="12" fill="#4b5c72">作业闭环被并行化</text>
+        <text data-page-node-id="85PzEtlpOEkTUJSkbfhnJN" x="294" y="112" text-anchor="middle" font-size="12" fill="#4b5c72">助教与训练层收缩</text>
+        <line data-page-node-id="1dUMC9NRBcCDP3khp2Z8ut" x1="382" y1="83" x2="406" y2="83" stroke="#9aa9bd" stroke-width="1.8" marker-end="url(#ar1)"></line>
+
+        <rect data-page-node-id="fP0tZL1WH3b1HpXsZ2i1bi" x="412" y="40" width="168" height="86" rx="12" fill="#fdf1e6" stroke="#c2621f" stroke-width="1.6"></rect>
+        <text data-page-node-id="ZlNfFeV5ZJK6FOH4WxU9wc" x="496" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#a3511a">负荷与心理痛点</text>
+        <text data-page-node-id="FxX7OcCfSZf49tnmPWnpy1" x="496" y="93" text-anchor="middle" font-size="12" fill="#7a5636">持续核验 · 认知负荷</text>
+        <text data-page-node-id="bEL8I5VdK5kT3sx9WnZNHK" x="496" y="112" text-anchor="middle" font-size="12" fill="#7a5636">署名与育人关系稀释</text>
+        <line data-page-node-id="SkBvJGhJXuseYpIms5jV1M" x1="584" y1="83" x2="608" y2="83" stroke="#9aa9bd" stroke-width="1.8" marker-end="url(#ar1)"></line>
+
+        <rect data-page-node-id="ApFEMuCiB4vh3stmbDJA8e" x="614" y="40" width="168" height="86" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+        <text data-page-node-id="LdWvF7HQeJZnx9DCU1DRzI" x="698" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">福祉机制设计</text>
+        <text data-page-node-id="EdRShvYZAoZevIUzAGbUNz" x="698" y="93" text-anchor="middle" font-size="12" fill="#3d6b66">把留痕变成教材</text>
+        <text data-page-node-id="LWJFiJrqevrc7BrClx1cNx" x="698" y="112" text-anchor="middle" font-size="12" fill="#3d6b66">把签发责任留给人</text>
+        <line data-page-node-id="QtZSQ58OeHsFt8yvIOLZVf" x1="786" y1="83" x2="810" y2="83" stroke="#9aa9bd" stroke-width="1.8" marker-end="url(#ar1)"></line>
+
+        <rect data-page-node-id="reGHAGPMK4Wafe5haPNgd0" x="816" y="40" width="176" height="86" rx="12" fill="#fff" stroke="#23436e" stroke-width="1.6"></rect>
+        <text data-page-node-id="xo3m9LhQG8jHxGan7MOACD" x="904" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#23436e">个人战略路线图</text>
+        <text data-page-node-id="0pUNbMQc6w6HzJMZgFnuCH" x="904" y="93" text-anchor="middle" font-size="12" fill="#4b5c72">从工具熟练</text>
+        <text data-page-node-id="iR2IlZXW6lv9JaeBBigFS6" x="904" y="112" text-anchor="middle" font-size="12" fill="#4b5c72">到参与制度设计</text>
+        
+      </g>
+    </svg>
+    
+  </figure>
+  </section>
+
+  <!-- ============ 模块 01 ============ -->
+  <section data-page-node-id="QC1QQqOtGnqsvHUmZCHJKA" id="m1">
+    <div data-page-node-id="gIcflQ56Mgn0i42okUjQqV" class="sec-head">
+      <div data-page-node-id="T1YqJdGLyT7HrzYN1jFV6o" class="sec-tag"><b data-page-node-id="iHWtIgAd6Ttx5ybSqJLEeh"></b>模块 01 · Personal Profiling</div>
+      <h2 data-page-node-id="Z0baT8FxNNs5C7gtjY2Jw9">个人职业画像与未来工作哲学</h2>
+      
+    </div>
+
+    <div data-page-node-id="8y0cdQLnF7A7HCAI5OeCkR" class="grid2">
+      
+      <div data-page-node-id="Z5VA7i5snScftyEy6VuDfC" class="mini">
+        <h4 data-page-node-id="bkNlF0KKZJypL8qvhzHjtR">想成为的人 </h4>
+        <p data-page-node-id="oGMw5ZGWZJBid2bNOaDvED">能够有效利用 AI，高效化提升教学质量的教师</p>
+      </div>
+      <div data-page-node-id="zYEEfHmSusVlj7sLjqxpVg" class="mini">
+        <h4 data-page-node-id="9c4G11Jfjcsmwh1CLuvSiR">当前的张力 </h4>
+        <p data-page-node-id="Kteq1M4fTFDAuwvGreBZQo">制作学习课程 PPT 需要自己寻找合适的材料，还要检查是否能够适配学生的能力；且制作效率慢，无法真正高效完成。</p>
+      </div>
+    </div>
+
+    
+
+    <h3 data-page-node-id="c0RUMDSgemjHqD5UqBM4yg">三条未来工作哲学</h3>
+    <div data-page-node-id="HPWRXsuaT7pYyBMBGAXsWx" class="grid3">
+      <div data-page-node-id="RQIRboIuNirW693s9B2pGk" class="mini">
+        <h4 data-page-node-id="iAWlFjeB5Rb0yTgMJ3lAts">01 / 定位</h4>
+        <p data-page-node-id="JD95FEdkPbt0BALRhEvaYA"><strong data-page-node-id="HZOr7LeGVoG4eywaPxzWF4">不做与机器比速度的人。</strong>把精力放在界定评价标准、设定约束与担责上；清华《指导原则》把「主体责任」与生成内容责任留给教师<sup data-page-node-id="qDiGNMC1Sp29M8rsy0xuB6" class="ref">[3]</sup>。</p>
+      </div>
+      <div data-page-node-id="jB4bOVS88aBKJInWupK7RE" class="mini">
+        <h4 data-page-node-id="h4bV6hGeDBwKn0ZLu9HA2y">02 / 能力观</h4>
+        <p data-page-node-id="GKWqBtoP63YwiAvKlc3XrV"><strong data-page-node-id="TEDSVnQs8WmUejMcan6Uru">能力是回路，不是存量。</strong>每次交付都留下可复盘样本，否则效率提升只会把学习机会一次性消耗掉。</p>
+      </div>
+      <div data-page-node-id="sEjCm7UKXSPJ5GpWRJstjC" class="mini">
+        <h4 data-page-node-id="kyZwCjFEdGw9s3pBhTrOzz">03 / 价值尺度</h4>
+        <p data-page-node-id="QgXcMdDcslLykewG0UFUqi"><strong data-page-node-id="RbHnHeuJ3HnEMSUTGbXu8A">效率的正当性取决于分配。</strong>省下的备课工时若换成更高论文指标，组织就失去培养后辈的土壤<sup data-page-node-id="3zJT8wjl9ch1Jm2yfIxiV7" class="ref">[1][5]</sup>。</p>
+      </div>
+    </div>
+    <figure data-page-node-id="U9BArztvcQjChR3eE4e4el">
+    <div data-page-node-id="UsR3DUvoQTDAjB2JuXuySy" class="tabs" data-group="radar">
+      <button data-page-node-id="Gf3xq853H7yB1gaHhFza5R" class="on" data-target="radar-a">当前自评</button>
+      <button data-page-node-id="ZuDAQDnG6F9sXODmPNushC" data-target="radar-b">目标态（1–2 年）</button>
+      <button data-page-node-id="Ys4cS5EcDSE8gW65q3mu4D" data-target="radar-c">两组对照</button>
+    </div>
+    <div data-page-node-id="FKn5kFbojiw4IJ0SJluR08" class="legend"><span data-page-node-id="2yKHAzLGtAWS8sKMSKlNX8"><i data-page-node-id="7i0TEAT7PT1itX0x1STTwu" style="background:#3a6ea5"></i>当前自评（示例）</span><span data-page-node-id="9zugthAr6rU6XYQtIdQSns"><i data-page-node-id="N4JUGThirASNg8vgxLNPxo" style="background:#c2621f"></i>智能体时代签发者 / 目标态</span></div>
+    <svg data-page-node-id="JnYIXUGEucHFo4BLklzG9x" viewBox="0 0 400 392" role="img" aria-label="技能雷达图：六项能力的当前自评与目标态对比">
+      <g data-page-node-id="hnjB7Ze2hRP2ZgALPnXFB2" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <!-- 网格 -->
+        <g data-page-node-id="VM4x4BwPGLddFFbGm9W8on" fill="none" stroke="#dfe5ee" stroke-width="1">
+          <polygon data-page-node-id="ElLR5F5wVv4SwIKB6Dznf2" points="200,60 312.6,125 312.6,255 200,320 87.4,255 87.4,125"></polygon>
+          <polygon data-page-node-id="NhcOJojBYwJ7NklMHJYzue" points="200,86 290,138 290,242 200,294 110,242 110,138"></polygon>
+          <polygon data-page-node-id="SoJsuOGTyLNGqYLKZjFx8C" points="200,112 267.5,151 267.5,229 200,268 132.5,229 132.5,151"></polygon>
+          <polygon data-page-node-id="NJrdFkKErhYguBsOhZl0hH" points="200,138 245,164 245,216 200,242 155,216 155,164"></polygon>
+          <polygon data-page-node-id="X3dtSRfCI691kDmR6kQV17" points="200,164 222.5,177 222.5,203 200,216 177.5,203 177.5,177"></polygon>
+        </g>
+        <g data-page-node-id="HEQXo8jx8Ht9wUQNUEIG6s" stroke="#dfe5ee" stroke-width="1">
+          <line data-page-node-id="rBdwU6G1X3Y0IhFj0NbGGs" x1="200" y1="190" x2="200" y2="60"></line><line data-page-node-id="h7gXD0HCMxrz2LHHtyrzQ3" x1="200" y1="190" x2="312.6" y2="125"></line>
+          <line data-page-node-id="EF2wHfJRbaiBu6mKwS05PV" x1="200" y1="190" x2="312.6" y2="255"></line><line data-page-node-id="TyOIibVaCb09XuNZOgGgSJ" x1="200" y1="190" x2="200" y2="320"></line>
+          <line data-page-node-id="tKf3fRmCZ3Q77RLLrkGe3F" x1="200" y1="190" x2="87.4" y2="255"></line><line data-page-node-id="RaXBugi7yheG7Hh94nh3ln" x1="200" y1="190" x2="87.4" y2="125"></line>
+        </g>
+        <!-- 数据多边形 -->
+        <polygon data-page-node-id="PpSqKKRwZwxGE0oIcnLJLE" id="radar-a" class="pane on" points="200,99 222.5,177 284.4,238.8 200,257.6 123.4,234.2 143.7,157.5" fill="rgba(58,110,165,.20)" stroke="#3a6ea5" stroke-width="2.2"></polygon>
+        <polygon data-page-node-id="6XE7mmcJC13BkGd3lZrpUE" id="radar-b" class="pane" points="200,79.5 295.7,134.7 278.8,235.5 200,287.5 109.9,242 98.7,131.5" fill="rgba(194,98,31,.18)" stroke="#c2621f" stroke-width="2.2"></polygon>
+        <g data-page-node-id="X6jOS5wvYovg4vQBB48ihi" id="radar-c" class="pane">
+          <polygon data-page-node-id="kv3bG6CHBMucSGooUyFG6M" points="200,99 222.5,177 284.4,238.8 200,257.6 123.4,234.2 143.7,157.5" fill="rgba(58,110,165,.16)" stroke="#3a6ea5" stroke-width="2"></polygon>
+          <polygon data-page-node-id="WrffJKW1XUOeyoGIUhpZZP" points="200,79.5 295.7,134.7 278.8,235.5 200,287.5 109.9,242 98.7,131.5" fill="rgba(194,98,31,.14)" stroke="#c2621f" stroke-width="2"></polygon>
+        </g>
+        <g data-page-node-id="vuoG80RgF0nHc5kzyVRLiP" id="radar-a-dots" class="pane on" fill="#3a6ea5">
+          <circle data-page-node-id="qDPMA8mQtR3RSCWD524Y3y" cx="200" cy="99" r="3.4"></circle><circle data-page-node-id="E9FSA36x35zj7QqpTHYFQU" cx="222.5" cy="177" r="3.4"></circle><circle data-page-node-id="DqdYkFJBiDdSHXrErtj5Ej" cx="284.4" cy="238.8" r="3.4"></circle>
+          <circle data-page-node-id="9flfxCkPU5POlZC2Jl81o3" cx="200" cy="257.6" r="3.4"></circle><circle data-page-node-id="aXjWSV5q7mvrRnwC1U3aFV" cx="123.4" cy="234.2" r="3.4"></circle><circle data-page-node-id="LKUQoVmGCMSAcEEDrMshvd" cx="143.7" cy="157.5" r="3.4"></circle>
+        </g>
+        <g data-page-node-id="EMf2hqcK3KsGzlBGnLhMza" id="radar-b-dots" class="pane" fill="#c2621f">
+          <circle data-page-node-id="uTi7WrGWpjgchNe4waquRb" cx="200" cy="79.5" r="3.4"></circle><circle data-page-node-id="6FXJ3Qt5t0t7YGBVNYBKdk" cx="295.7" cy="134.7" r="3.4"></circle><circle data-page-node-id="uPjV1VLghPgUdAhAWHA06R" cx="278.8" cy="235.5" r="3.4"></circle>
+          <circle data-page-node-id="YJJv4NKrNrV38x49mJjcq2" cx="200" cy="287.5" r="3.4"></circle><circle data-page-node-id="b0QYrR4yCJbxDpQSTBK8ck" cx="109.9" cy="242" r="3.4"></circle><circle data-page-node-id="jGXPcssHbGeerq2NpUn7mi" cx="98.7" cy="131.5" r="3.4"></circle>
+        </g>
+        <!-- 轴标签 -->
+        <g data-page-node-id="IPBhogujaqtc6bHDydLETH" font-size="12.5" fill="#3d4b60" font-weight="600">
+          <text data-page-node-id="xWPKqv3U0HaoTqq9cyGEo5" x="200" y="42" text-anchor="middle">学术判断</text>
+          <text data-page-node-id="6dLJBL2HAqkWxJea7RrPhI" x="336" y="118" text-anchor="middle">智能体编排</text>
+          <text data-page-node-id="pMZYSwRhZGQCaz4kWCJd8e" x="336" y="268" text-anchor="middle">证据溯源</text>
+          <text data-page-node-id="TuPej6hlwLwF5pn6VhrfdV" x="200" y="348" text-anchor="middle">教学设计</text>
+          <text data-page-node-id="vx0IRkLMDWX0O1zdlXtEti" x="64" y="268" text-anchor="middle">学术伦理</text>
+          <text data-page-node-id="J3q6HxQgJ5JlxqcC4MCR4Q" x="64" y="118" text-anchor="middle">复盘教学</text>
+        </g>
+        
+      </g>
+    </svg>
+    
+  </figure>
+  </section>
+
+  <!-- ============ 模块 02 ============ -->
+  <section data-page-node-id="5vn1uswyM0hN7xXoCqDAXk" id="m2">
+    <div data-page-node-id="430mD3PRcCdstJ4uijuAd8" class="sec-head">
+      <div data-page-node-id="Y60zGfmXnJrVw8p2dCHcIT" class="sec-tag"><b data-page-node-id="QunoxWeKGZ8tugUA1JSs3y"></b>模块 02 · Deep-Dive</div>
+      <h2 data-page-node-id="WQxpoCp8BMHF4LTQCUVvBV">前沿科技深度剖析与工作重塑研究</h2>
+      <p data-page-node-id="L5DAiXcrMdwlEErDu6BGJB" class="lead">选定技术：<strong data-page-node-id="ECKtnhgmHT8lR88cIcL1SK">智能体工作流（Agentic AI）</strong>；选定行业：<strong data-page-node-id="81iSkuEYaKHee5WOUcAX6l">高等教育 / 高校教师</strong>，聚焦作业闭环、文献综述与学术评价。下文对应工作流程、雇佣形态、技能图谱与人口结构。</p>
+    </div>
+
+    <h3 data-page-node-id="PCn5VU7ukGn89l4VSqVs2d">2.1 从「响应」到「行动」：差别不在模型，在授权边界</h3>
+    <p data-page-node-id="ntlgWOyqdSaRGOoX12MFod">生成式 AI 是<strong data-page-node-id="IHGhZZT22VSKLHlFUt7n1N">响应范式</strong>：教师提问、模型回答。智能体工作流是<strong data-page-node-id="gHsmADzRaY5zEJGH6XHMMd">行动范式</strong>：给定目标，系统自行拆解任务、检索文献、跨源核验并生成讲义或评语草稿。差别在<strong data-page-node-id="vqydyjNJcA5YQ44HNRChtD">人被授权让系统「先做」而非「先答」</strong><sup data-page-node-id="nFJEA1WpBGFoos8bdhO26s" class="ref">[2]</sup>。</p>
+    <p data-page-node-id="qeM5Wod9Ud3SxuWQ1ZAIWn"><strong data-page-node-id="2MVrcAovpUPahWmtn1Zy50">行业角色随之反转</strong>：亚利桑那州立大学与 OpenAI 共建校园智能体，自称「共同开发者」而非采购方<sup data-page-node-id="pXkmtkQTkrWphWSr6SN9Nw" class="ref">[4]</sup>；清华亦以 390 余门课程试点把教学场景沉淀为智能体能力<sup data-page-node-id="7Vc0py8RQ4Cp04ju5XDsXf" class="ref">[3]</sup>。</p>
+    
+
+    <h3 data-page-node-id="ADEuIZ7SRHAezJyw3sWFPv">2.2 工作流程重构：以一次课程作业闭环为例</h3>
+    <p data-page-node-id="sOe9jAGykdtifwVwjQMTZ8">传统流程里青年教师与助教承担整条链：布置作业 → 批阅 → 汇总错因 → 讲评答疑 → 登录成绩 → 复盘。智能体把线性链改为<strong data-page-node-id="GkNZRzbZDFCZ4ZzHDkV85b">并行</strong>：四路同时运行并留痕，人的介入收敛到「定义标准」与「复核签发」两端<sup data-page-node-id="D9im9am7M0dtVmLTxZEa10" class="ref">[8]</sup>。</p>
+    <p data-page-node-id="hk5BToBPMFftfxag3DyW7H">末端核验<strong data-page-node-id="SuCW9Pcd7CNfMxbcyYyZTc">不是形式主义</strong>。清华《指导原则》要求教师对生成内容负责、导师提供<strong data-page-node-id="6waHjeMBAeeyOoQs9nGZyf">全过程监督</strong><sup data-page-node-id="l3w0IzQn81TCBtFBN4jAB0" class="ref">[3]</sup>；《学位法》第 37 条把代写认定交给学位评定委员会，而 AI 检测结果不能作为唯一依据，须经复核与申辩<sup data-page-node-id="QNRDGS36VDkkUx8gnnYAOF" class="ref">[9]</sup>。</p>
+      <figure data-page-node-id="L5vVlLcUHLux3CLG4puxCL">
+    <p data-page-node-id="RZmS502fU7JQHwyDr2sucw" class="ref" style="margin:0 0 6px"><b data-page-node-id="hK8JVB8cf1WHypvCXfW843">图 3a｜Before · 人工线性链</b></p>
+    <svg data-page-node-id="WDEacWLtjodcj8MvfJiMiY" viewBox="0 0 1000 262" role="img" aria-label="课程作业闭环传统人工工作流">
+      <defs data-page-node-id="dQSwF7Z07NH2D8y8bs4SUI"><marker data-page-node-id="DC9TqIjSODLc8oKu3khaLi" id="ar2" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path data-page-node-id="KJfqyRSJMStIoYK0dz1nOB" d="M0,0 L9,4.5 L0,9 z" fill="#8b9ab0"></path></marker></defs>
+      <g data-page-node-id="kbrcVXYuJdGAE1Jmih7138" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <text data-page-node-id="qOCFD4WHWW5W52YIXsgF59" x="14" y="28" font-size="14" font-weight="700" fill="#23436e">Before｜青年教师 + 研究生助教承担整条执行链（一次作业约 2–3 天）</text>
+        <g data-page-node-id="WOEWznKhYjq1EL17jeor92" font-size="12.5" fill="#3d4b60" text-anchor="middle">
+          <rect data-page-node-id="vEWmFNzCoNNrdPizTy3w78" x="14" y="52" width="142" height="66" rx="10" fill="#eef3fa" stroke="#c9d6e6"></rect><text data-page-node-id="KPlHssh9vQtTj4kdWggmNQ" x="85" y="80" font-weight="700" fill="#23436e">布置与收作业</text><text data-page-node-id="wY0LyCKTkpGrjhWvtv3lSN" x="85" y="103">核对提交名单</text>
+          <rect data-page-node-id="FlXEIjZxANFVJvXfd2jxQe" x="176" y="52" width="142" height="66" rx="10" fill="#eef3fa" stroke="#c9d6e6"></rect><text data-page-node-id="kRNuX6Z5caFhli1QFr3rjE" x="247" y="80" font-weight="700" fill="#23436e">逐份批阅</text><text data-page-node-id="tzyifDVszKkMIrzK5jtjXH" x="247" y="103">按照答案批改</text>
+          <rect data-page-node-id="Hv7SRd3JWdcJatYorjtk7o" x="338" y="52" width="142" height="66" rx="10" fill="#eef3fa" stroke="#c9d6e6"></rect><text data-page-node-id="FjdA3ZkdNdeoGDv9X6yGdu" x="409" y="80" font-weight="700" fill="#23436e">汇总错因</text><text data-page-node-id="6hl2H1dnvjXUmzCKv8flPN" x="409" y="103">汇总错题集</text>
+          <rect data-page-node-id="Q5mm5RxVOt5uOM2gjNFpwW" x="500" y="52" width="142" height="66" rx="10" fill="#eef3fa" stroke="#c9d6e6"></rect><text data-page-node-id="7yhrVxktIEwDVm1r7e8NvF" x="571" y="80" font-weight="700" fill="#23436e">讲评答疑</text><text data-page-node-id="seq4ElAelXnJGls7hxPCQe" x="571" y="103">习题课与 office hour</text>
+          <rect data-page-node-id="05W86bWmEaOlSRmITHRpxo" x="662" y="52" width="142" height="66" rx="10" fill="#eef3fa" stroke="#c9d6e6"></rect><text data-page-node-id="5vZfBBDtiCLV4vrau8sVuI" x="733" y="80" font-weight="700" fill="#23436e">登录成绩</text><text data-page-node-id="xfi7Nz2uquCgvRGJbDTFJk" x="733" y="103">复核与归档</text>
+          <rect data-page-node-id="EWqMu24oRkPnpxzTTMb0Xq" x="824" y="52" width="162" height="66" rx="10" fill="#e8f5f2" stroke="#0f766e"></rect><text data-page-node-id="OD0i4TkgGunE7xEG9yfIVx" x="905" y="80" font-weight="700" fill="#0f766e">主讲教师复核</text><text data-page-node-id="ZPoeq20dDSofJvdoZUPPPU" x="905" y="103">唯一的判断节点</text>
+        </g>
+        <g data-page-node-id="S54cfAu3PQosc6NNkZTsK0" stroke="#8b9ab0" stroke-width="1.8" marker-end="url(#ar2)">
+          <line data-page-node-id="1efdNcZdWG88PxHFaNN07L" x1="158" y1="85" x2="172" y2="85"></line><line data-page-node-id="Dk6HAd3sNHWixSN9zlhFDi" x1="320" y1="85" x2="334" y2="85"></line>
+          <line data-page-node-id="kXR2THMmfmEz79Fi8JhZnM" x1="482" y1="85" x2="496" y2="85"></line><line data-page-node-id="QGEXRYzivKX7oGWajlKAVR" x1="644" y1="85" x2="658" y2="85"></line><line data-page-node-id="ZS5Sn6TKhKK4PuDDYks7jE" x1="806" y1="85" x2="820" y2="85"></line>
+        </g>
+        
+        
+        
+        
+        
+      </g>
+    </svg>
+    <p data-page-node-id="viEJgwMYSDc8zCDAeY5mnS" class="ref" style="margin:22px 0 6px"><b data-page-node-id="4VtjXBPcRGvaluuDEMCoHw">图 3b｜After · 智能体并行 + 人在回路</b></p>
+    <svg data-page-node-id="tDyc6y5175AOaaJmAJmS3o" viewBox="0 0 1000 262" role="img" aria-label="课程作业闭环智能体重构后工作流">
+      <defs data-page-node-id="hAX6tEmRHKGjNplWpvMgGg"><marker data-page-node-id="shpAdLOmu1ginC0wswN5xy" id="ar3b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path data-page-node-id="v4ZZttsNGKWrYzDGeYUZuB" d="M0,0 L9,4.5 L0,9 z" fill="#c2621f"></path></marker></defs>
+      <g data-page-node-id="lyKG547fmNBm34hzj9DqJz" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <text data-page-node-id="U9VcApLtXzx7JHOzb1TfCo" x="14" y="28" font-size="14" font-weight="700" fill="#23436e">After｜智能体集群并行执行，人在两端承担判断</text>
+        <rect data-page-node-id="QrB7YSwJvljupgUI88PQQm" x="14" y="50" width="150" height="86" rx="10" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.8"></rect>
+        <text data-page-node-id="P0Q8HFzKa398iQDzvjmjkz" x="89" y="76" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">① 定义请求</text>
+        <text data-page-node-id="5ybaYgaoChzY4OMAOwb5Jv" x="89" y="97" font-size="11.5" fill="#3d6b66" text-anchor="middle">目标 · 数据源 · rubric</text>
+        <text data-page-node-id="VuJGKJZxdPjCPgA2TVJ9FE" x="89" y="116" font-size="11.5" fill="#3d6b66" text-anchor="middle">升级阈值 · 成功标准</text>
+        <text data-page-node-id="3Gy0gubD0qQnpX3I2wJnrR" x="89" y="131" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="700">人（前置判断）</text>
+        <line data-page-node-id="Vcwq95v3ACSYj9TZD3DpNi" x1="166" y1="93" x2="190" y2="93" stroke="#c2621f" stroke-width="2" marker-end="url(#ar3b)"></line>
+        <rect data-page-node-id="kKegSixYqQ6KACxQPfJzxS" x="198" y="44" width="560" height="100" rx="12" fill="#f4f7fb" stroke="#b8c9de" stroke-dasharray="5 4"></rect>
+        <text data-page-node-id="2moHrp0vwZ8UmC8E7Eok1o" x="214" y="64" font-size="12.5" font-weight="700" fill="#23436e">智能体集群（并行 · 可追溯轨迹）</text>
+        <g data-page-node-id="gWkS67nsMijvlb2xc0R54p" font-size="12" text-anchor="middle" fill="#3d4b60">
+          <rect data-page-node-id="WsMkNqjtFCYP7iDCDRmF78" x="212" y="74" width="122" height="56" rx="8" fill="#fff" stroke="#c9d6e6"></rect><text data-page-node-id="VhEhgtKFOmJV1xHydqdfmN" x="273" y="97" font-weight="700" fill="#23436e">作业初筛 / 反馈</text><text data-page-node-id="Ad2EFp8kBhVB64qSxHRnro" x="273" y="117">A₁</text>
+          <rect data-page-node-id="yzAuvCi9qSfCMZHxhlInl5" x="348" y="74" width="122" height="56" rx="8" fill="#fff" stroke="#c9d6e6"></rect><text data-page-node-id="66JgWkc299FD4HwexvRyTq" x="409" y="97" font-weight="700" fill="#23436e">学情聚类</text><text data-page-node-id="6AtPC0gfix75mS1YWx7KlV" x="409" y="117">A₂</text>
+          <rect data-page-node-id="HVYAlisXrBXgPjWy5azmvC" x="484" y="74" width="122" height="56" rx="8" fill="#fff" stroke="#c9d6e6"></rect><text data-page-node-id="Kt3PCZr8knBDbkrlr8wm48" x="545" y="97" font-weight="700" fill="#23436e">诚信初检</text><text data-page-node-id="Q4Y58DHvRGZxRqAuiLfxkP" x="545" y="117">A₃</text>
+          <rect data-page-node-id="QhV3wyafGud06xeq1gqhNM" x="620" y="74" width="122" height="56" rx="8" fill="#fff" stroke="#c9d6e6"></rect><text data-page-node-id="HLP0vcfTJ6upmfXai3GotM" x="681" y="97" font-weight="700" fill="#23436e">例题与资源</text><text data-page-node-id="meMnO4DMNT5pzBfs1CoNhj" x="681" y="117">A₄ → 升级</text>
+        </g>
+        <line data-page-node-id="12Tk0aYQbCFDkhIsNtFuWb" x1="760" y1="93" x2="790" y2="93" stroke="#c2621f" stroke-width="2" marker-end="url(#ar3b)"></line>
+        <rect data-page-node-id="lGQJaFyQ4jCBh8AO1PnBML" x="796" y="50" width="190" height="86" rx="10" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.8"></rect>
+        <text data-page-node-id="AwylODCrU9Evh2n6kFUPHJ" x="891" y="76" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">② 核对与签发</text>
+        <text data-page-node-id="Ed5sEOVzoxYDROlL3ESkhJ" x="891" y="97" font-size="11.5" fill="#3d6b66" text-anchor="middle">逐条回溯引证 · 修正误判</text>
+        <text data-page-node-id="aJme2DcGpi3kSS2AiqmCWu" x="891" y="116" font-size="11.5" fill="#3d6b66" text-anchor="middle">承担育人责任 · 具名</text>
+        <text data-page-node-id="L5X908HmwqB71WGViiYOcV" x="891" y="131" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="700">人（末端判断）</text>
+        
+        <text data-page-node-id="8p18FhnY10BxI1ytTAFFFK" x="30" y="185" font-size="13.5" font-weight="700" fill="#a3511a">被抽走的是训练层：</text>
+        <text data-page-node-id="8QN1j3XmJQD48hJbB4fWR7" x="168" y="185" font-size="13.5" fill="#7a5636">执行环节不再由人完成，新教师被要求「先有判断力，才有机会练习判断力」＝ 判断力悖论</text>
+        
+        
+      </g>
+    </svg>
+    
+  </figure>
+
+    <h3 data-page-node-id="QIRbqz1r75hAKPH7149tbj">2.3 雇佣形态：预聘制金字塔的底层被抽掉</h3>
+    <p data-page-node-id="I7PC4xaArCbiCD1lwC3y91">变化不在人数而在结构。<strong data-page-node-id="exEj7PUHol6jAUpvlZzHIV">预聘—长聘制</strong>下，助教批改与文献摘录既是产出也是训练。调查显示青年教师日均工作 10–12 小时、一半以上用于备课<sup data-page-node-id="GZav9yhQUQqR5Rkw2hz0a9" class="ref">[5]</sup>；而多校已明确「新任教师一般不配助教、鼓励使用 AI 助教」<sup data-page-node-id="pGQqaCuzXlwXxw9kqDt9Ow" class="ref">[12]</sup>，入口层正被压缩。</p>
+    <p data-page-node-id="LIMthjB5Q0mgqKfWDg9bAR"><strong data-page-node-id="WmKCnqPQvKuB2U1xEWvhB2">判断力悖论</strong>由此成立：聘期考核要求三至六年内证明独立学术判断<sup data-page-node-id="jzr9jCyTaPIH56um52Tr8W" class="ref">[5][6]</sup>，而「知道输出何时错了」恰来自被抽走的重复工作——新人<strong data-page-node-id="g7S9ZFNzGYUOXKoIQi8DFZ">被要求先有判断力，才有机会练习判断力</strong>。且最易被 AI 加速的正是论文数等量化指标，效率红利若抬高考核阈值，减负便反向加压<sup data-page-node-id="Nh8Wd17hBStIPfM3dAW5vb" class="ref">[1][6]</sup>。</p>
+    <figure data-page-node-id="X8mZeFbUKjyHv92zZwnWeG">
+    <svg data-page-node-id="tlmzCCEG6W6KbgMYlyCkQj" viewBox="0 0 1000 268" role="img" aria-label="高校学术阶梯从金字塔向哑铃型演变">
+      <defs data-page-node-id="ntZXOx40TTRLMoJiRlSr0h"><marker data-page-node-id="RqmyHvw3SydN3dki3JK3DJ" id="ar4" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path data-page-node-id="GOCNPCO0v7pUHRkkl7dTlo" d="M0,0 L10,5 L0,10 z" fill="#c2621f"></path></marker></defs>
+      <g data-page-node-id="UEV0tCgJM9QACrLIMIPOxr" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <text data-page-node-id="ji5JGjvhFsYyYqes165xZo" x="170" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#23436e">传统预聘—长聘金字塔</text>
+        <rect data-page-node-id="5EGiv0XvGILsDdkK1NTR8v" x="112" y="52" width="116" height="40" rx="6" fill="#d9e4f2" stroke="#23436e" stroke-width="1.4"></rect>
+        <text data-page-node-id="YXtImCGlIeY6dlgmfNZx7b" x="170" y="70" text-anchor="middle" font-size="12" fill="#23436e" font-weight="700">长聘教授</text>
+        <text data-page-node-id="ytLUQ5Qh4q2ytte7hj178w" x="170" y="85" text-anchor="middle" font-size="10.5" fill="#3d4b60">学术判断与署名</text>
+
+        <rect data-page-node-id="Qbw1j8fjglJEJmwDtC0wfX" x="72" y="94" width="196" height="40" rx="6" fill="#e3ebf6" stroke="#23436e" stroke-width="1.4"></rect>
+        <text data-page-node-id="qrFrmPLGKcPZ6LlE5N98si" x="170" y="112" text-anchor="middle" font-size="12" fill="#23436e" font-weight="700">预聘教师</text>
+        <text data-page-node-id="26yzZYwEinu2w5JuDMfBqK" x="170" y="127" text-anchor="middle" font-size="10.5" fill="#3d4b60">教学科研并进 · 聘期考核</text>
+
+        <rect data-page-node-id="diVf5fe2iSh66wN7hx4NZ6" x="30" y="136" width="280" height="40" rx="6" fill="#eef3fa" stroke="#23436e" stroke-width="1.4"></rect>
+        <text data-page-node-id="lauu8DIOcNdDGAdBNmZ1RO" x="170" y="154" text-anchor="middle" font-size="12" fill="#23436e" font-weight="700">助教 / 科研助理</text>
+        <text data-page-node-id="ERFiVdaCZqhOwUnhjOzruY" x="170" y="169" text-anchor="middle" font-size="10.5" fill="#3d4b60">批改 · 摘录 · 报账填表</text>
+
+        <text data-page-node-id="A3CGBT6ymHABliGiTjudGk" x="170" y="204" text-anchor="middle" font-size="11.5" fill="#6b7789">预聘制：以青年教师的时间投入换取长聘资格</text>
+
+        <line data-page-node-id="cKew44lmpoCOXeJbHIXvj4" x1="322" y1="114" x2="410" y2="114" stroke="#c2621f" stroke-width="2.4" marker-end="url(#ar4)"></line>
+        <text data-page-node-id="11Xf8FakgaDYGR8msluxF7" x="366" y="100" text-anchor="middle" font-size="12" fill="#a3511a" font-weight="700">Agentic AI</text>
+
+        <text data-page-node-id="rvwhzFle9TE7iRD1RTSIX2" x="660" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#23436e">智能体时代：哑铃型 / 阶梯反转</text>
+        <path data-page-node-id="XYKfD16DciPFojrRYdP1GS" d="M470,52 L850,52 L830,92 L690,92 L690,164 L830,164 L850,204 L470,204 L490,164 L630,164 L630,92 L490,92 Z" fill="#eef3fa" stroke="#23436e" stroke-width="1.5"></path>
+        <text data-page-node-id="zI2RRJkbtqkiBtzr6XlFl8" x="660" y="78" text-anchor="middle" font-size="12" fill="#23436e" font-weight="700">长聘层：学术声誉与判断溢价（更稀缺）</text>
+        <text data-page-node-id="aQCJ9zgsKDNlpxwsX4MRkf" x="660" y="134" text-anchor="middle" font-size="12" fill="#a3511a" font-weight="700">中层扩张：智能体监督 · 异常处置 · 评价设计</text>
+        <text data-page-node-id="VX0BaVZFdGRFQCqLkWHTYr" x="660" y="190" text-anchor="middle" font-size="12" fill="#23436e" font-weight="700">底层收缩：批改、摘录与初稿由智能体承接</text>
+        <rect data-page-node-id="89e4GdIu1fFM00ejUhcsMv" x="470" y="222" width="380" height="34" rx="8" fill="#fdf1e6" stroke="#e8c39e"></rect>
+        <text data-page-node-id="AK44u2FV1ff26JpHV3XsIB" x="660" y="244" text-anchor="middle" font-size="12.5" fill="#a3511a">断裂处：青年教师从哪一级进入？谁教他们判断？</text>
+        <text data-page-node-id="EHFi0GxVAtfhR1L1LHLFVz" x="500" y="120" text-anchor="middle" font-size="11" fill="#6b7789">↑</text>
+        <text data-page-node-id="71kuUEMWrKDnpr4Tba9mZg" x="820" y="120" text-anchor="middle" font-size="11" fill="#6b7789">↑</text>
+      </g>
+    </svg>
+    
+  </figure>
+
+    <h3 data-page-node-id="KWI4qZebJQjw670K8D8sVf">2.4 技能图谱：什么在升值，什么在贬值</h3>
+    <p data-page-node-id="GgcAfVw8HPkcJHKUKx6nYt">把结构变化译成能力语言即得表 1：<strong data-page-node-id="glxJ41LpYvKhmhOpQQ8k0p">证据溯源、输出评估、学术伦理</strong>升值，手工摘录与作业初批贬值。同时<strong data-page-node-id="2vQ9EhcED2agGM2to19sjM">论文计数开始松动</strong>——六部门《指导意见》推行代表性成果评价<sup data-page-node-id="htGd145YQ8ndYh0EEZfDCz" class="ref">[6]</sup>，OECD 指只看成果的评估已失效、须转向过程导向<sup data-page-node-id="DA6Spr8M3piAyxUDPMJUfT" class="ref">[8]</sup>；效率红利如何分配，遂成治理问题。</p>
+    <table data-page-node-id="Bw08g4YGxQC3aiy5YBLEK7" class="tbl">
+      <thead data-page-node-id="xDu18zsxBoBIsWwdma37LS"><tr data-page-node-id="tzliHJgRK4L1yK8FVCd3rd"><th data-page-node-id="nd12Fv7QaL9io6OU9xMeyR" style="width:22%">能力维度</th><th data-page-node-id="ccAE79yDZFbsfuPhO6tpvR" style="width:26%">传统初级岗的典型要求</th><th data-page-node-id="cfAz8xIunC4PVnXIJsRpUl" style="width:30%">智能体时代的新要求</th><th data-page-node-id="IcjS8plKO2j1xE5Fi96IKT" style="width:22%">对应理论 / 证据</th></tr></thead>
+      <tbody data-page-node-id="hATl6PfptrQE8eq0ru5GKP">
+        <tr data-page-node-id="QHb4OtHtVkQz4F92lLe6xc"><td data-page-node-id="EoQWGxlNEztKmB8DthsIoQ"><strong data-page-node-id="KzHvAMqLQxDutSGdpeBicr">证据溯源与评估</strong></td><td data-page-node-id="qOpnySWuW5YR9V2RVBwMhA">手工检索、摘录、做综述卡片</td><td data-page-node-id="VdEggWb9vHnjqeylDpVxax">指定可信库与纳入标准、逐条回溯智能体引证</td><td data-page-node-id="cbdBtgH5lGyC1IK3lgBk6T">任务重构<sup data-page-node-id="qqYAbIfcH6hjZiTOKb7IPN" class="ref">[10]</sup> / 主体责任<sup data-page-node-id="jwiS4wlQlvFhd6PterpYCO" class="ref">[3]</sup></td></tr>
+        <tr data-page-node-id="8oPiNWDOBCRgwECugPygf4"><td data-page-node-id="cmLDuhUwacMsw1L54v6jXv"><strong data-page-node-id="F7qxagfMxJL2mxBmKwjKo3">评价标准与约束</strong></td><td data-page-node-id="J1S1u8sBOWnAOQP7nWsoQM">按统一模板出题打分</td><td data-page-node-id="CAoEtU3VsbdoADiHrUhKNv">分解目标、书写 rubric、设定异常升级阈值</td><td data-page-node-id="Bi6FDamQqcaEk80LAYqG12">智能体编排<sup data-page-node-id="5kCe4T0JUS8QGsLTq5868y" class="ref">[2]</sup></td></tr>
+        <tr data-page-node-id="7lxFW7epm3H4Wv9WElkgN4"><td data-page-node-id="vl4H9Dswuc6WxkxyTzvE1S"><strong data-page-node-id="99vRZqS1yaBQLAb7r6lbHY">输出评估</strong></td><td data-page-node-id="5eOpWlky23zEryEHNUuk2v">自检答案与格式完整性</td><td data-page-node-id="mneSCxFG4wcpg0hftBS4Vc">识别幻觉引证、AI 代写误判，判断何时推翻</td><td data-page-node-id="J2RNIxRHZrJFDdiVglzYer">OECD 2026<sup data-page-node-id="iXrI1EUGpcoOJiILEodWoP" class="ref">[8]</sup> / 查重争议<sup data-page-node-id="CsgfYrTo4QGaRHLlYpjSEb" class="ref">[9]</sup></td></tr>
+        <tr data-page-node-id="jPEfPgn1MNwzQiuoow429s"><td data-page-node-id="idrmfCeHeE1OZHsDC6e945"><strong data-page-node-id="13qxBw44jWOCVF2IsLgGxG">学术判断</strong></td><td data-page-node-id="QCIT78itVElPuYU9CkzrNt">在长期批改与文献梳理中慢慢养成</td><td data-page-node-id="rBh4bMml5AU7tXwcQGY2bG">被要求入职即具备 → <span data-page-node-id="fBjZACIBnHqXj47JwG9IFj" class="num">判断力悖论</span></td><td data-page-node-id="OCWLrN2gZDzzVZSmLACmbd">预聘制缺口<sup data-page-node-id="njepYGxSJGfLrpbKU60NwZ" class="ref">[5][6]</sup></td></tr>
+        <tr data-page-node-id="iT4vGKU1jn8cCFv5WSgZmv"><td data-page-node-id="wboXPJckJEIvmaW4BflZgO"><strong data-page-node-id="w0YMTMFPtoHNAHSZMx2Pkp">学术伦理与育人责任</strong></td><td data-page-node-id="R5IZy2pXSsi2sGHEqq6K03">遵循科研诚信清单</td><td data-page-node-id="FnewMzTvguhNTUEbkH06vP">披露声明、数据脱敏、导师监督、师生关系与署名</td><td data-page-node-id="gaaPlMFTC631KAvvIjoMEG">清华原则<sup data-page-node-id="ScBiCOOBptWDoioBX0jYDi" class="ref">[3]</sup> / 学位法<sup data-page-node-id="yTOYAZ8741xJuGqJG2uSim" class="ref">[9]</sup></td></tr>
+        <tr data-page-node-id="S7k4C0ZQfcOPH3Ho09iwWK"><td data-page-node-id="A4ZYZO98yA1g6CLAE4Vi7V"><strong data-page-node-id="4tS7n0intZUrnRvjyeGEpb">过程性评价与复盘</strong></td><td data-page-node-id="chJMnW3H3yHOZo2WBuFbVd">以期末分数与论文数为绩效</td><td data-page-node-id="A8AGvHC6CwioxvWjiCQPpa">把每次人工修正沉淀为教学样本、评价学习过程</td><td data-page-node-id="68UUvKQNWC5Us6ZLE8qP20">Gibbs / 经验学习<sup data-page-node-id="tQBe9FsMgIXY9FRyJaK77n" class="ref">[11]</sup></td></tr>
+      </tbody>
+    </table>
+    
+
+    <h3 data-page-node-id="A4jXkkC1VkE0FD3hRyHtHw">2.5 全球化与人口结构：谁承担成本，谁获得机会</h3>
+    <p data-page-node-id="EZ1dsJ9rVVSeQFeDCjEXSD">智能体抹平了非英语母语学者的写作门槛，却也把「课程交付」压缩为可跨境复制的产品；「慕课出海」正把这一趋势制度化<sup data-page-node-id="hdif3MDYtKE36f6xcfU5zZ" class="ref">[12]</sup>。</p>
+    <p data-page-node-id="Cpv8mFvWDYlT4rsDdz5QW5">制度层面出现<strong data-page-node-id="jyODB6XBAPRDFJOIJ8mJoJ">监管碎片化与真空期</strong>：中国以《学位法》与校级指南为主<sup data-page-node-id="zvF6ZuVXGGfQrxmTULHqfG" class="ref">[3][9]</sup>，OECD 2026 记录二十余国指引虽趋同，「责任」却被分摊而无人具体承担<sup data-page-node-id="RTeBlZbI5YaCGBeyvoTEpZ" class="ref">[8]</sup>；UNESCO 框架给出素养标准却非强制<sup data-page-node-id="orcdBvMz5c2T1k73KiFq7H" class="ref">[12]</sup>。责任已落在教师身上、配套机制未立，这正是模块 03 以机制设计为主体的理由。</p>
+    <p data-page-node-id="1Yj1XqfL9GqxwvdR91R2zI">人口结构同样分层：高教在校生约 2032 年达峰、2040 年前后回落，专任教师需求由增转减<sup data-page-node-id="fuqTHUqzVwPoVdf7EGkgoH" class="ref">[13]</sup>；少子化与 AI 叠加，使预聘制从「筛选」滑向存量竞争。大学教师心理不健康检出率已达 56.6%<sup data-page-node-id="bsaJ3PY5PY7E33dN5rrGGU" class="ref">[7]</sup>，人才断层会比技术替代更早到来。机会集中在教学设计、学习分析与教育 AI 治理等新岗位<sup data-page-node-id="5EFs2l3Zh5LZJa6MAVDybH" class="ref">[6][12]</sup>。</p>
+    <div data-page-node-id="LleM4rcKGe8CVYagypgtFN" class="callout">
+      <p data-page-node-id="WA4Lvg93n1Q3sIsU4FN2Ug"><strong data-page-node-id="FEGSFC7rBAfyZ8J5byGyfF">SBTC、任务重构、JD-R 与代理理论</strong>共同指向：<em data-page-node-id="eW2Idl6lV36ONHb8mT756L">技术改变的是任务分配，而分配方式可以被设计</em>。</p>
+    </div>
+  </section>
+  <!-- ============ 模块 03 ============ -->
+  <section data-page-node-id="cMbnm6eV4pqOoA6mdRTwMh" id="m3">
+    <div data-page-node-id="dokDqudEbCZMpAkiwF6DqR" class="sec-head">
+      <div data-page-node-id="9xsajHFzTujDYpLVGo2V9h" class="sec-tag"><b data-page-node-id="On66UJLgZK76snvYMT8h7A"></b>模块 03 · Workplace &amp; Well-being Design</div>
+      <h2 data-page-node-id="sew4XiD3N4Avo5IDidHdlf">未来工作场所环境与员工福祉创新设计</h2>
+      <p data-page-node-id="hhshJqBx6sqHu84wEST80N" class="lead">问题不是「教师会不会用 AI」，而是「有没有为判断力留下位置」。解法须回到流程与制度，而非加一层福利。</p>
+    </div>
+
+    <h3 data-page-node-id="Xy5BdvvXX9eoTHGrnF8PFf">3.1 痛点识别：效率上升，为什么人反而更累</h3>
+    <p data-page-node-id="u1NYpgPUa5u04GJXxJgI4x">高校教师福祉基线本就不佳：俞国良给出大学教师心理不健康检出率 56.6%，「行政事务繁琐」与「考核压力」为两大压力源<sup data-page-node-id="6uJdzUh1HHvxALAf7TLMhp" class="ref">[7]</sup>。</p>
+    <p data-page-node-id="4DedJVVmIOLOIhUPDwUlTA">它带来的不是减负，而是<strong data-page-node-id="UHQ5ORKJId0PUvoBOWbqum">负荷形态的置换</strong>。OECD 2026 警告过度依赖会让「学生变成被动消费者、<strong data-page-node-id="kWU2YGvqqTi2Up384GbaGu">教师变成监督者</strong>」，出现「元认知懒惰」与「虚假精通的幻觉」<sup data-page-node-id="NugXEcp9eC2RLsRQk3dLx0" class="ref">[8]</sup>。省下的时间少以休息返还，取而代之的是<strong data-page-node-id="1kzbERudDGnQGUZF3QQeeR">核查负担</strong>：AI 检测误判催生「降 AI 率」的猫鼠游戏，教师须逐份复核与组织申辩<sup data-page-node-id="ETkCuv1DMwKCQtuyyt5Zcd" class="ref">[9]</sup>；频繁用 AI 亦与批判性思维下降相关<sup data-page-node-id="EgAdYuQkwyvwhj8D3P6328" class="ref">[11]</sup>。</p>
+    <div data-page-node-id="zGzmI9SQ121TsJqchjZJ7x" class="grid2">
+      <div data-page-node-id="Pf6T1led1GnwYFnIQEH14q" class="mini">
+        <h4 data-page-node-id="VJuT34Cqjq04KuwG79Q0ac">工作要求侧 ↑ 持续高警觉 + 无限核验</h4>
+        <p data-page-node-id="XoNdmuSM0GcEo8lMnbct24">随时发现幻觉引证与 AI 代写误判；「人在回路」易成无限责任<sup data-page-node-id="Q8Q56RqJv0sGAGh3YMwRMc" class="ref">[3][8]</sup>。</p>
+      </div>
+      <div data-page-node-id="3uiGIZYz6BM9XT8jbaZpKa" class="mini">
+        <h4 data-page-node-id="tTNBRfOF14G2U9tdmSp6XJ">资源侧 ↓ 反馈回路断裂</h4>
+        <p data-page-node-id="vS6ubCJ3unv8RmWVz7Ci8H">「从做中学」的素材没了；导师只看到最终论文与成绩，指导只能针对成品。</p>
+      </div>
+      <div data-page-node-id="42oPTDgsxOt7cqJPDWbnNH" class="mini">
+        <h4 data-page-node-id="EcK1MfxQ8bKNt1tjGbWCkl">关系侧 ↓ 归属感稀释</h4>
+        <p data-page-node-id="eKcxDh7U0797gkt8tDAVO9">AI 学伴承接答疑，师生互动这一判断力与韧性的载体被抽走<sup data-page-node-id="0mZR0kkst1RBBd7LiCjR8l" class="ref">[8]</sup>。</p>
+      </div>
+      <div data-page-node-id="rl9fDdESePDDnfNDDV55Le" class="mini">
+        <h4 data-page-node-id="Bumelns0H0vMi1HNRipkgP">意义侧 ↓ 署名与育人责任模糊</h4>
+        <p data-page-node-id="HRtyRaqywhwK4iM19ICNPa">「这份评语是谁的判断」难以回答；贡献不可见会削弱成就感与责任伦理<sup data-page-node-id="28rMHUZCBWVeoKtBiODHRt" class="ref">[3][9]</sup>。</p>
+      </div>
+    </div>
+    <div data-page-node-id="F1VnKMPFTHYkK8RPzqlkYW" class="callout"><b data-page-node-id="Vh8Lq3QWuoQZOCDbCGiEuT">关键转向</b>
+      <p data-page-node-id="Zo372C62f2FyTSxCZgJdjn">这些痛点是<strong data-page-node-id="489RDeFAjS8tCMFzyWuJ0u">流程重构的产物</strong>，解法应把被抽走的<strong data-page-node-id="mXKVOoxWE5Cofgnj4wRLEN">训练层</strong>用制度装回去——呼应 OECD「与教师共同设计」<sup data-page-node-id="W0YpkNJ1vYHHJwSPWIj0Yf" class="ref">[8]</sup>。</p>
+    </div>
+
+    <h3 data-page-node-id="TDsRm7SNAHEEpMWOmcVXkJ">3.2 设计思维路径：双钻模型</h3>
+    <figure data-page-node-id="V4KyrHhtdkSB30YMA4xrl5">
+    <svg data-page-node-id="EQp2WLHDoKcoNm2KtyjEYL" viewBox="0 0 1000 244" role="img" aria-label="设计思维双钻模型：发现、定义、开发、交付">
+      <g data-page-node-id="rakwnByQ6r4hFQO1uvYMA5" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <path data-page-node-id="4cZk0gUABxlQCRfalDGjmm" d="M28,116 L168,40 L308,116 L168,192 Z" fill="#eef3fa" stroke="#23436e" stroke-width="1.8"></path>
+        <path data-page-node-id="Z8nygvm64PCvlB98BFGfBR" d="M308,116 L448,40 L588,116 L448,192 Z" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.8"></path>
+        <text data-page-node-id="jThAkf2z5ppDNtMOH5Mfni" x="100" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#23436e">发现</text>
+        <text data-page-node-id="z6LX7DYjrykrNyeaVdxH6P" x="100" y="132" text-anchor="middle" font-size="11" fill="#4b5c72">Discover · 发散</text>
+        <text data-page-node-id="hbY12UCVZ9hngVQOpxaYJy" x="238" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#23436e">定义</text>
+        <text data-page-node-id="vw8i4IiFDqR9jgoTrQdw4B" x="238" y="132" text-anchor="middle" font-size="11" fill="#4b5c72">Define · 收敛</text>
+        <text data-page-node-id="ETIvMhWvoUUdBU2n11IpjL" x="380" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">开发</text>
+        <text data-page-node-id="01GgrstCA4CWZtq9Jq0s9s" x="380" y="132" text-anchor="middle" font-size="11" fill="#3d6b66">Develop · 发散</text>
+        <text data-page-node-id="ADtq0UPVhtENearswBbCBe" x="518" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">交付</text>
+        <text data-page-node-id="kifradBOCY2mQJoU8iGJxf" x="518" y="132" text-anchor="middle" font-size="11" fill="#3d6b66">Deliver · 收敛</text>
+        <g data-page-node-id="U19u3f9Vy6XrlUChL354Li" font-size="11.5" fill="#6b7789">
+          <text data-page-node-id="GBgVzDkSAr93pEo4Qif0bF" x="28" y="216">课程日志 / 教师访谈</text>
+          <text data-page-node-id="igTOFBAHgjjRhNjZAyZRL2" x="168" y="216" text-anchor="middle">问题重述</text>
+          <text data-page-node-id="O8gD34LAhZDO41EZHZNIpc" x="308" y="216" text-anchor="middle">机制原型 ×5</text>
+          <text data-page-node-id="G5pRfCD38g9Z6KWWlJJQXU" x="448" y="216" text-anchor="middle">单课程 8 周试点 + 指标</text>
+          <text data-page-node-id="GlGWJnGoamVtDwjQV2R9LA" x="588" y="216" text-anchor="end">迭代</text>
+        </g>
+        <rect data-page-node-id="DTzt3xeFc6aM85KbvkS9je" x="616" y="46" width="370" height="140" rx="12" fill="#fdf1e6" stroke="#e8c39e"></rect>
+        <text data-page-node-id="9ygr6wAVVT3kyhf5mWyR7a" x="636" y="74" font-size="13.5" font-weight="700" fill="#a3511a">定义阶段的问题重述</text>
+        <text data-page-node-id="C67B9ozu3mxTfjSxmag4oE" x="636" y="102" font-size="12.5" fill="#7a5636">× 原问题：教师不会用 AI、抵触新工具</text>
+        <text data-page-node-id="L9i2tvXMHo692J0AfADmlG" x="636" y="128" font-size="12.5" fill="#7a5636">√ 重述后：大学把批改与摘录交给智能体后，</text>
+        <text data-page-node-id="Q8kRuIHKGl9SIeCRWxTCcm" x="636" y="150" font-size="12.5" fill="#7a5636">　没有为「判断力如何被培养」留下任何机制</text>
+        <text data-page-node-id="VlrtALyAX1GWZjCivUheTM" x="636" y="174" font-size="12" fill="#a3511a" font-weight="700">→ 设计对象从「人」转为「流程与制度」</text>
+      </g>
+    </svg>
+    <figcaption data-page-node-id="Kkx6j8BUevo395kzO2deOf"><b data-page-node-id="REJTaOWUj7t0tBgH1dJjvj">图 5｜设计思维双钻路径。</b>左侧发散收集课程工作流日志与教师访谈证据，收敛后把问题从「教师技能不足」重述为「培养机制缺位」；右侧再发散出五个机制原型并收敛为单课程 8 周试点。问题重述是这套设计的关键创新点，也是它区别于常规「加培训、加福利」建议的地方。</figcaption>
+  </figure>
+
+    <h3 data-page-node-id="sRY6Cvp6FPM703LTsAnCup">3.3 创新方案：「判断力共同体」</h3>
+    <p data-page-node-id="GocRrw73LyZLMhCyHK2OQm">我提出的不是空间装修，而是把智能体输出重新变成教学素材的<strong data-page-node-id="ptlGUr1eS6BP9dwAMrW6s0">机制</strong>：五个组件覆盖物理与虚拟环境，「共判室」裁决争议，「留痕墙」沉淀依据。核心只有一句——把图 3b 里本会丢弃的轨迹接回人的学习回路。</p>
+    <figure data-page-node-id="vfzOHkPxFCN75w5S9WQX9X">
+    <svg data-page-node-id="ZHSCpih8EGCA2CosIiTgur" viewBox="0 0 1000 300" role="img" aria-label="判断力共同体五组件闭环机制图">
+      <defs data-page-node-id="DgjgIaIbLprvVnrl4ifVLZ"><marker data-page-node-id="HcOChVhgcVzAI71MHKRkhY" id="ar5" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path data-page-node-id="MhZuWWQNtonvMQZTsgZ35R" d="M0,0 L9,4.5 L0,9 z" fill="#0f766e"></path></marker></defs>
+      <g data-page-node-id="ZR6nSEc6gAB67tAzEnqYLs" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <text data-page-node-id="DdL0pAUhvagwxfn6VVfVrS" x="500" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#0f766e">目标：让判断力可培养 · 让负荷可排班 · 让责任可归属</text>
+        <g data-page-node-id="C4oFCOVzyzCv60uU2iz9xH" font-size="12">
+          <rect data-page-node-id="KJHUgibPSAHuV3qSRH3Hku" x="12" y="50" width="182" height="112" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+          <text data-page-node-id="vCGIwlcFtmhc0KBu8oIv8l" x="103" y="76" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">① 复盘回路</text>
+          <text data-page-node-id="lJ4k2DOsYafGJjCdu9JO42" x="103" y="98" text-anchor="middle" fill="#3d6b66">请求 · rubric / 智能体轨迹</text>
+          <text data-page-node-id="DSd2qevdNV0lrxvmwWkoYI" x="103" y="117" text-anchor="middle" fill="#3d6b66">人工修正 · 具名反馈</text>
+          <text data-page-node-id="pSzKTp5YbYJzFLnnQAxdsK" x="103" y="140" text-anchor="middle" fill="#0f766e" font-weight="700">四段留痕 → 周度教材</text>
+
+          <rect data-page-node-id="oC9SbhffCpwBK38aCfdcCI" x="212" y="50" width="182" height="112" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+          <text data-page-node-id="stnTTp8HqYwa1qHaC8WHUB" x="303" y="76" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">② 轮转监督学徒制</text>
+          
+          <text data-page-node-id="VUUNCKoAlx1AeU9XZLBaPi" text-anchor="middle" fill="#3d6b66"><tspan data-page-node-id="HYQqRoIys7l9kpgbuKAG4G" x="303" y="98">教师与学生共同轮转</tspan><tspan data-page-node-id="zYx8tTYWMJ8cKgVFUbrnE4" x="303" y="117">智能体增强课程</tspan></text>
+          <text data-page-node-id="FtriGiuunZzy7cZN5BU6I0" x="303" y="140" text-anchor="middle" fill="#0f766e" font-weight="700">以广度替代重复深度</text>
+
+          <rect data-page-node-id="0uQtLm6crR3BkrkwPVIR7a" x="412" y="50" width="182" height="112" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+          <text data-page-node-id="VycfZfldxcvY664XqtdfwB" x="503" y="76" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">③ 认知负荷预算</text>
+          <text data-page-node-id="ljK0LTZR47yor8mdLfKsGr" x="503" y="98" text-anchor="middle" fill="#3d6b66">高警觉核验时段设上限</text>
+          <text data-page-node-id="e5p5Q8NSSrN3Luld7Z3C5T" x="503" y="117" text-anchor="middle" fill="#3d6b66">保护备课答疑 + 升级阈值</text>
+          <text data-page-node-id="pEjHx8gjL2WCrCfrpZKckm" x="503" y="140" text-anchor="middle" fill="#0f766e" font-weight="700">无限责任 → 可排班</text>
+
+          <rect data-page-node-id="XGtXaKPM6hQYHYSdWCuQPE" x="612" y="50" width="182" height="112" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+          <text data-page-node-id="4RipnOXERkgKWc3MQ2WEsB" x="703" y="76" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">④ 人在回路署名制</text>
+          <text data-page-node-id="LHD01d72gDIwCqdshAsLJX" x="703" y="98" text-anchor="middle" fill="#3d6b66">标注智能体贡献</text>
+          <text data-page-node-id="kNpZCDQvFMf71Exs4oI6wR" x="703" y="117" text-anchor="middle" fill="#3d6b66">与具名签发教师</text>
+          <text data-page-node-id="stoYtCH7iegrHfkaHHta3W" x="703" y="140" text-anchor="middle" fill="#0f766e" font-weight="700">签发可见 · 责任可归因</text>
+
+          <rect data-page-node-id="edMnioHVW6rUGVbNWzP4Om" x="812" y="50" width="176" height="112" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+          <text data-page-node-id="HkTG0ESjjdJUKt0FRccMvp" x="900" y="76" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">⑤ 共判室</text>
+          <text data-page-node-id="lyim548aCdfUL5CUnRyN0S" x="900" y="98" text-anchor="middle" fill="#3d6b66">实体：争议裁决 / 共判会</text>
+          <text data-page-node-id="sbJavnXBeiKcfMF5FCF47E" x="900" y="117" text-anchor="middle" fill="#3d6b66">数字：决策留痕墙</text>
+          <text data-page-node-id="7dN7PPp6dyTYMSAFvJngAi" x="900" y="140" text-anchor="middle" fill="#0f766e" font-weight="700">隐性判断 → 组织记忆</text>
+        </g>
+        <g data-page-node-id="ptUcwJsaPOWvIQsQm8mo3P" stroke="#0f766e" stroke-width="1.8" marker-end="url(#ar5)">
+          <line data-page-node-id="kGzfXzOrXPEBU3BpuaUfF5" x1="196" y1="106" x2="208" y2="106"></line><line data-page-node-id="heWS9s3zqiHRGl5HrKXqug" x1="396" y1="106" x2="408" y2="106"></line>
+          <line data-page-node-id="ETvDGlPosKIBAaOe6gNzER" x1="596" y1="106" x2="608" y2="106"></line><line data-page-node-id="wiWJ1jW8z0r28ycwgKhvSU" x1="796" y1="106" x2="808" y2="106"></line>
+        </g>
+        <path data-page-node-id="JDGMvfUunl0fCeWV8vVX7T" d="M900,166 L900,206 L103,206 L103,166" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ar5)"></path>
+        <text data-page-node-id="et7OvwfhYbwG3uSYUAc7GC" x="500" y="198" text-anchor="middle" font-size="12" fill="#0f766e" font-weight="700">每周循环：共判会产出的修正样本回流至复盘回路，持续更新教材与升级阈值</text>
+        <rect data-page-node-id="7NVuBYWl8qks6eIPMNWCdo" x="12" y="226" width="976" height="58" rx="10" fill="#fdf1e6" stroke="#e8c39e"></rect>
+        <text data-page-node-id="cXTtEZkl4n0PHpHdY4h0qo" x="30" y="249" font-size="12.5" font-weight="700" fill="#a3511a">治理红线：</text>
+        <text data-page-node-id="67ZAeVrCVXJFLLOwaJp3ry" x="110" y="249" font-size="12.5" fill="#7a5636">四段留痕仅用于教学与流程改进，不得作为绩效、职称评审或裁员依据 —— 否则教师会隐藏修正，回路立即失效。</text>
+        <text data-page-node-id="e2wym86UwQsePYXF0rkCE7" x="30" y="270" font-size="12" fill="#7a5636">理论对应：SDT 的自主性←升级阈值、胜任感←复盘回路、关联性←共判室；心理安全←「错误可公开讨论且不带惩罚」[11]。</text>
+      </g>
+    </svg>
+    
+  </figure>
+
+    <h3 data-page-node-id="jKXGZPeB9FBm5TwFrwyE2U">3.4 可行性与评估</h3>
+    <table data-page-node-id="ELv0BkE9wAHKKgIwB5SVWF" class="tbl">
+      <thead data-page-node-id="9unAgzj98B6wMCOptmsdOa"><tr data-page-node-id="mwK054vkFuaDdx1PQ4GxhL"><th data-page-node-id="e0KZ8rBLPDco6Hj0M87r69" style="width:18%">维度</th><th data-page-node-id="HOASNYO2IsnwYfnG1q1UlQ" style="width:36%">落地设计</th><th data-page-node-id="HlULZaqsMvGeYo5rXXX6FJ" style="width:26%">可验证指标</th><th data-page-node-id="5PLeLBkUtaKniDffNff1Xs" style="width:20%">主要风险 / 控制</th></tr></thead>
+      <tbody data-page-node-id="QLOMi854NVPAr6Zna9ci4a">
+        <tr data-page-node-id="tsg2aIpjixoPFxAokhEfJV"><td data-page-node-id="SWr02IPTRJuB1pIf1R2fhv"><strong data-page-node-id="FjGUiBrgJoG1gOh9zEdkGV">试点范围</strong></td><td data-page-node-id="FNjJ7Ilkb78bzHIJqqeYqn">选 1 门本科课程（1 名主讲教师、2 名青年教师、3 名研究生助教、1 名教学设计师），为期 8 周，不改学生评分规则</td><td data-page-node-id="nKXeKv8aFJi2aMwIjenxx9">留痕完整率 ≥ 90%；周度教材产出 8 份</td><td data-page-node-id="78TqFYMkUYC3mLSdtGDxoW">期末周挤出复盘时间 → 将共判会固定为不可占用的 45 分钟</td></tr>
+        <tr data-page-node-id="PT0ABptUwh78otNX1WyxXc"><td data-page-node-id="LALJ8BQadMADjtAbHemwSm"><strong data-page-node-id="K8atFXy9dvFv4fmxuHwdJI">负荷</strong></td><td data-page-node-id="AWvWFCXHmKE7IW9eSdvPsr">高警觉核验时段每日上限 2.5 小时；升级阈值写入请求模板；保护 uninterrupted thinking time</td><td data-page-node-id="h0d7ddgxt17Ms3cXabzQNm">超时警觉时段下降；自评认知负荷量表前后对比</td><td data-page-node-id="zKma9fBzo83rWlQa8X65Js">交卷高峰吞噬余量 → 明确「效率收益不得自动转为提前出分」</td></tr>
+        <tr data-page-node-id="0WWwnF2vcCz2tZmWJys4GF"><td data-page-node-id="YMOzJlZL3bYfDEptpGbm29"><strong data-page-node-id="2bXsnrkiRHhLqEHJn3Wa0G">能力</strong></td><td data-page-node-id="QS9RKDS36FNFFjKfsFmyo5">青年教师 6 个月内，教师与学生共同轮转智能体增强课程；每季度一次「幻觉引证压力测试」</td><td data-page-node-id="M3mVWhKrthqkhn7G6dG0dI">错误识别率、独立判断样本数、雷达自评增量</td><td data-page-node-id="ug4QXj45ppPCR1ihFsoZix">轮转变成打杂 → 每轮绑定一次面向学生的讲评机会</td></tr>
+        <tr data-page-node-id="i668KHCDLQb31KnVDZ1ROj"><td data-page-node-id="sJZMIVgcKNwLPr9oA1sXWT"><strong data-page-node-id="0jdNhcbuwJgjUOXEsBDXZx">责任与合规</strong></td><td data-page-node-id="GhlQZuVXBAJYxCuUBU5w1N">四段留痕 + 具名签发；数据脱敏、禁止用于厂商训练；学生知情同意与申辩渠道单列</td><td data-page-node-id="l7f74ms1GcbMoHCeCInF3R">签发可追溯率 100%；保密审查零例外</td><td data-page-node-id="pt1EzE5EmpErNwqtn8IIUe">留痕被用于考核 → 写入治理红线，见下方</td></tr>
+        <tr data-page-node-id="aX15OfJmiVkxYpuKU2oj0v"><td data-page-node-id="auZp3Ta7MVvo6mZxBzyU0D"><strong data-page-node-id="kkHhbzNWGnOLFHShHZ4eez">归属感</strong></td><td data-page-node-id="R1gYLaiV4XlpFWm1xuDmoi">每周共判会 + 决策留痕墙；导师须说明「为什么这样改」而非只给答案</td><td data-page-node-id="QDjaNe1TbSCfCbFHfM06DV">同伴咨询频次、离职意向问卷、心理安全量表</td><td data-page-node-id="vTkbV3UTR5azyyJodHK1cE">流于形式 → 由系主任主持，产出的修正样本必须回流教材</td></tr>
+      </tbody>
+    </table>
+    
+
+    <div data-page-node-id="JR7TLPrEeHHumL1Kqyzilf" class="callout"><b data-page-node-id="ItpXPRVXaunUOOpDWmplgu">治理红线</b>
+      <p data-page-node-id="vnhcDtNb7VO3hIyX720W27">四段留痕<strong data-page-node-id="HUx5NyWQmxMNFBfmegvJyB">仅用于教学与流程改进</strong>，不得作为绩效或职称评审依据，否则教师会隐藏修正、回路失效<sup data-page-node-id="rjYROPQvFmuKjU1u7eidGY" class="ref">[6]</sup>；须脱敏、不得进入厂商训练，检测分数不得替代学术判断，学生须有申辩渠道<sup data-page-node-id="vrDZoH2crrHlrSG6sA1fQQ" class="ref">[3][9]</sup>。对应自我决定理论与心理安全<sup data-page-node-id="yqXewAACEgKhVtxYvkNWv8" class="ref">[11]</sup>。</p>
+    </div>
+  </section>
+
+  <!-- ============ 模块 04 ============ -->
+  <section data-page-node-id="cHx9AHaKHBaEyifnuy3zY6" id="m4">
+    <div data-page-node-id="frh7rmfGloaBjM0DtW8xgR" class="sec-head">
+      <div data-page-node-id="nC8bvDLEETblzpsdiVaWqt" class="sec-tag"><b data-page-node-id="AE5Wm9zmlZxtrQWTmeg7sQ"></b>模块 04 · Reflective Journey &amp; Roadmap</div>
+      <h2 data-page-node-id="udLcFlFAyc3tEiDP2mSmQo">学期学习反思历程与未来行动路线图</h2>
+      
+    </div>
+
+    <h3 data-page-node-id="5NFyOPZpZBf6iYKnCiAq49">4.1 结构化反思：三个认知转折</h3>
+    <p data-page-node-id="H2O6DsrYVdA8WHEkrFi7WD">本模块采用 <strong data-page-node-id="xdxtXnaQXoMLHjB4MFU4aO">Gibbs 反思循环</strong>（描述—感受—评价—分析—结论—行动计划）与 What / So What / Now What 结构，把「分析」接到课程的任务重构视角<sup data-page-node-id="keCGACtpaKbQSYYtA6Uhi1" class="ref">[11]</sup>。</p>
+
+    <div data-page-node-id="2CnqXNiKXAIf2eP2i3BYUz" class="card">
+      <h4 data-page-node-id="fM31PRKLGcVjifXMsRqUTy" style="margin-top:0">转折一 · 描述与感受：从「我会不会被替代」开始</h4>
+      <p data-page-node-id="RoNnilHEBI8SVqdkuSnvBO">一开始作为助教去辅导学生，需要自己去搜集资料和试题集。这需要花费大量的时间成本，且无法保证所汇集材料的高质量性和专业性。自从接触AI后，我从制作者变型为判断者，AI能在几分钟内总结知识点并生成PPT，而我只需要对其进行判断和修正。这大大提高我的办事效率，但也同时也对自己产生了怀疑——AI能高效性做到我需要长时间才能做到的事，那我是否以后会被其所替代。</p>
+    </div>
+    <div data-page-node-id="7WmR3GVu6w04xcoCS80pms" class="card">
+      <h4 data-page-node-id="TjmQOkivAyv2jyS8TI3kE6" style="margin-top:0">转折二 · 评价与分析：被替代的是任务束，不是职业</h4>
+      <p data-page-node-id="QinP0lX7E4lq6w8h4945Aa">课程的历史与任务重构视角让我换了把尺子：技术接管的是可编码任务束<sup data-page-node-id="IkugRGeH7snWJWVc14YDCN" class="ref">[10]</sup>。断裂处不在「我够不够努力」，而在我是否能对其所产出的内容负责，能够把握其中的触手范围。<strong data-page-node-id="qwwACAqbEZ66QIvRMW1S0l"></strong></p>
+    </div>
+    <div data-page-node-id="tA2B9PRODXD6sCgSZe9Vkq" class="card">
+      <h4 data-page-node-id="qg692wYmYjMFFHz0UB1CXX" style="margin-top:0">转折三 · 结论：技术转变本质是分配性的</h4>
+      <p data-page-node-id="6ERdxsfAOOHwbssHl48tSj">推到制度层后，布鲁金斯「真正的问题不是技术能做什么，而是谁拥有权力」<sup data-page-node-id="fFZsA8YfzrQyyuupO0PsSy" class="ref">[1]</sup>改写了我。我不再用「技术 → 岗位」的直线看问题，而改问四个分配问题：工时的收益归谁、核查负荷谁承担、判断力由谁教、出错责任谁负。模块 03 的五组件正是对这四问的回答——后果是被<strong data-page-node-id="sjNcCtcI7GBhWsPNLa6lMk">设计</strong>出来的<sup data-page-node-id="HHoQF15jDINY7Cga52KFDi" class="ref">[8]</sup>。</p>
+    </div>
+    <figure data-page-node-id="k7XMu4HRdOlihfQnYGJpzL">
+    <svg data-page-node-id="Qf1pAoDCKGz9TOBDKiVqLA" viewBox="0 0 1000 196" role="img" aria-label="心智模型三次迭代图">
+      <defs data-page-node-id="NvRUHVKmWdqXBm7HZ2vChz"><marker data-page-node-id="ZIB6VuW0f9hH67Cp22iSzz" id="ar6" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path data-page-node-id="aWp1KNIduLFF6EjfSMDWWQ" d="M0,0 L10,5 L0,10 z" fill="#c2621f"></path></marker></defs>
+      <g data-page-node-id="pUcxE4af2EQkxCFtKHAWBx" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <rect data-page-node-id="Rk9UYNoQADiLpqKbavhCSY" x="12" y="34" width="292" height="106" rx="12" fill="#fff" stroke="#c9d6e6" stroke-width="1.6"></rect>
+        <text data-page-node-id="5e3oQuOC3Dtsg2tlKgz24x" x="32" y="60" font-size="12" font-weight="700" fill="#6b7789">模型 1 · 学期初</text>
+        <text data-page-node-id="WYlslmAxQt2j8Y0Md0aO2X" x="32" y="88" font-size="15" font-weight="700" fill="#23436e">「AI 是更快的工具」</text>
+        <text data-page-node-id="GvKcDPplC3zHR3VHFEfFJW" x="32" y="114" font-size="12.5" fill="#4b5c72">关注点：助教与青年教师会不会消失</text>
+        
+        <line data-page-node-id="GuvS1HzDh0ajQTm1FJXLp0" x1="308" y1="87" x2="342" y2="87" stroke="#c2621f" stroke-width="2.2" marker-end="url(#ar6)"></line>
+
+        <rect data-page-node-id="XRL51JWdEFs5Su57oSEuIj" x="354" y="34" width="292" height="106" rx="12" fill="#eef3fa" stroke="#3a6ea5" stroke-width="1.6"></rect>
+        <text data-page-node-id="dSXC5FT1bDBDjKX3usBeYL" x="374" y="60" font-size="12" font-weight="700" fill="#3a6ea5">模型 2 · 期中</text>
+        <text data-page-node-id="N8LcPwRWw6B296GgLH9NIX" x="374" y="88" font-size="15" font-weight="700" fill="#23436e">「被重构的是任务束」</text>
+        <text data-page-node-id="tdVNasPpNvAi31vEYjIwxp" x="374" y="114" font-size="12.5" fill="#4b5c72">关注点：预聘底层 / 训练层断裂</text>
+        
+        <line data-page-node-id="G1WsObcGjzf731XM6sU5f6" x1="650" y1="87" x2="684" y2="87" stroke="#c2621f" stroke-width="2.2" marker-end="url(#ar6)"></line>
+
+        <rect data-page-node-id="JFIyLUmo1NGHPYsL0HEMgC" x="696" y="34" width="292" height="106" rx="12" fill="#e8f5f2" stroke="#0f766e" stroke-width="1.6"></rect>
+        <text data-page-node-id="TiTxNp25MLBxkqmBa8HzXV" x="716" y="60" font-size="12" font-weight="700" fill="#0f766e">模型 3 · 学期末</text>
+        <text data-page-node-id="5nKgesntLMqWXYX7cyF2OC" x="716" y="88" font-size="15" font-weight="700" fill="#0f766e">「技术转变是分配性的」</text>
+        <text data-page-node-id="WEbCstw5nGRTv6Ye213erA" x="716" y="114" font-size="12.5" fill="#3d6b66">关注点：谁得利 / 谁承担成本</text>
+        
+        
+      </g>
+    </svg>
+    
+  </figure>
+
+    <h3 data-page-node-id="XE1wFjB80Hc3GRY657Oi2W">4.2 未来 1–2 年职业适应性战略路线图</h3>
+    <p data-page-node-id="p4VVUmXoTRp2hGPKUcLYvo">路线图按「<strong data-page-node-id="kMw7sIqmyeSLRTQzWLCiEU">可验证证据</strong>」而非愿望清单设计：每阶段须产出一件实证制品。目标岗位不设传统助教岗，而设<strong data-page-node-id="i84xzTbLZBnfNZ6y8qW9fv">教学设计师 / 学习分析 / 教育 AI 治理</strong>等逆势扩张的位置<sup data-page-node-id="XC5tAvmZpjUAdJs5UDmRuP" class="ref">[6][12]</sup></p>
+    <figure data-page-node-id="AC8JfmFOOpcaHQzZhTa0Yq">
+    <svg data-page-node-id="FkGqsxzC6vPtm50nh2FtzQ" viewBox="0 0 1000 214" role="img" aria-label="未来一到两年职业适应性战略路线图时间轴">
+      <g data-page-node-id="sdxNwnv7G4O2yI4QiE9JJY" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+        <line data-page-node-id="0VG8rdwsrhzcPgN0uEnIKG" x1="40" y1="86" x2="960" y2="86" stroke="#c9d6e6" stroke-width="3"></line>
+        <g data-page-node-id="b4EzQpcr7j8nJFeLvxWai1" fill="#23436e">
+          <circle data-page-node-id="56oxmuUvUBABYaeRkA1a9Y" cx="120" cy="86" r="9"></circle><circle data-page-node-id="VkXwQSB1r6UUTPnr08dWq4" cx="360" cy="86" r="9"></circle><circle data-page-node-id="zSuFdAs4KkNOG4bdGCgq7Y" cx="640" cy="86" r="9"></circle><circle data-page-node-id="weV1tUhwWAlncoDp1THKuj" cx="880" cy="86" r="9"></circle>
+        </g>
+        <g data-page-node-id="u68Kw99jYVKgH6qV0MD0Sc" font-size="12.5" font-weight="700" fill="#23436e" text-anchor="middle">
+          <text data-page-node-id="uttPbr2xjt5vJNe1z4EDSZ" x="120" y="58">阶段一 · 0–3 个月</text>
+          <text data-page-node-id="1HUBGflCOJUmPCetPernEd" x="360" y="58">阶段二 · 3–9 个月</text>
+          <text data-page-node-id="f7znEsYv3YI00NnH2j0NZ3" x="640" y="58">阶段三 · 9–18 个月</text>
+          <text data-page-node-id="cqRib8FHbBxhuqCPDoiIY5" x="880" y="58">阶段四 · 18–24 个月</text>
+        </g>
+        <g data-page-node-id="3gLcsqECGDJUsms8Y4fcwV" font-size="12" fill="#3d4b60" text-anchor="middle">
+          <text data-page-node-id="OmbAwAV95Dma6PyYDrGt0c" x="120" y="118">建立 AI 流利度</text><text data-page-node-id="okOWBwFIOyExNekqr3BSWy" x="120" y="138">与证据溯源习惯</text>
+          <text data-page-node-id="48Av59N7S7q18w848CeShD" x="360" y="118">真实课程中跑通</text><text data-page-node-id="e5PdH0fCuk540xkHB8O7Vg" x="360" y="138">「定义—复核—签发」</text>
+          <text data-page-node-id="UJuNsvGrY9E3TrB19GVCwM" x="640" y="118">补治理与学术伦理</text><text data-page-node-id="8aO5xXtnHpaHpgLaH3sDrq" x="640" y="138">产出机制设计提案</text>
+          <text data-page-node-id="hUyXXCt96Ibh8SpAnoW0dq" x="880" y="118">以教学设计 / 教师发展</text><text data-page-node-id="dhFooNT1KCf36IFDAGKnI9" x="880" y="138">与 AI 治理为目标求职</text>
+        </g>
+        <g data-page-node-id="aMYvw4jcMDc39gwIFv6ait" font-size="11.5" fill="#a3511a" text-anchor="middle">
+          <text data-page-node-id="yUdJSYwSBSUJyEX9uSA05B" x="120" y="178">证据：3 份带留痕综述样本</text>
+          <text data-page-node-id="eMoyEj6lWo0ZmZa1g0qm1c" x="360" y="178">证据：1 份完整复盘报告</text>
+          <text data-page-node-id="nN2rKiGQvXO6C3TERrdIcq" x="640" y="178">证据：机制提案 + 误判测试</text>
+          <text data-page-node-id="ANBJoDlwuqeWySevVZ1PfD" x="880" y="178">证据：更新版 ePortfolio</text>
+        </g>
+        
+      </g>
+    </svg>
+    
+  </figure>
+    <table data-page-node-id="D9Kk2pQUV2DHcM8A5haDdP" class="tbl">
+      <thead data-page-node-id="K9eUsCrHlb7iSglDonSDWY"><tr data-page-node-id="hrGajdtcWmAHQlSs9Gf1Yk"><th data-page-node-id="9CCtIPLe5yyaH1qD7eyBgn" style="width:16%">阶段</th><th data-page-node-id="3PAybsEwIV7Kcjk5rsh1bY" style="width:26%">目标</th><th data-page-node-id="M0CvzbgiXfnMJnDB0lojoW" style="width:34%">具体行动</th><th data-page-node-id="cHFUgycVae7csA3WwtGphP" style="width:24%">可验证证据</th></tr></thead>
+      <tbody data-page-node-id="OQiimTIWr8tNZEDoBZ0fhB">
+        <tr data-page-node-id="T3gQBB6ZUDRt7igLnDF4d9"><td data-page-node-id="BSNnG37znwaX3yKCAzlp9X"><strong data-page-node-id="DTQVZl41uJjmmprzTXdxMy">一 · 0–3 月</strong></td><td data-page-node-id="DnSQf6Sekh7FBNrhbt1syf">建立 AI 流利度与证据溯源习惯</td><td data-page-node-id="Cy2Fg0HewRhdEFoWjugEZN">用公开课程大纲与文献库，练习「每条引证回溯原文」；读完清华《指导原则》、OECD 2026 与 UNESCO 教师 AI 框架</td><td data-page-node-id="SyHpNVCjBmuCONEedKrIp5">3 份带四段留痕的综述样本</td></tr>
+        <tr data-page-node-id="2GUCTsRvqLZiM5pwaXa9ZV"><td data-page-node-id="K7VPr89urEkLIU2B5lgRka"><strong data-page-node-id="azhyUamKcHaWUpdi25RDkr">二 · 3–9 月</strong></td><td data-page-node-id="g9ekDgdARG3aRUr7Ih6u5V">在真实课程中跑通「定义—复核—签发」</td><td data-page-node-id="Ndk5R7zWJzwZ19QIsChRVr">在每次课程中，学生使用 AI 后需要有老师的复盘报告；老师要对其进行判断，并进行签名认证</td><td data-page-node-id="91aLj6RXBLNYbNWFa87j1l">1 份完整复盘报告 + 雷达自评 v2</td></tr>
+        <tr data-page-node-id="hN9nC8a2ZxTSHTAI5GqNpI"><td data-page-node-id="9mOap39CAcOO0ap8JhEq1A"><strong data-page-node-id="5R4x6ksMFIzqZT3eQy2ibQ">三 · 9–18 月</strong></td><td data-page-node-id="TsCvjUlK6E29aoVLEuq8mx">补治理与学术伦理，产出机制提案</td><td data-page-node-id="keXb3Ld4JX1VzrJK058Mek">把模块 03 的五组件写成可评审提案；设计一套 AI 检测误判的申诉与压力测试流程并试跑</td><td data-page-node-id="iCNK9FDcw9CmvdKX3YORy7">机制提案 + 误判 / 幻觉测试结果</td></tr>
+        <tr data-page-node-id="CvCPC3J6w7XceQrgVzHBQL"><td data-page-node-id="tKa9iU7d57O6CPXZaD9JsM"><strong data-page-node-id="ckINWJY1ilNOPuGAD8wtKA">四 · 18–24 月</strong></td><td data-page-node-id="OUYxMUdgd1Ooac4DnTur4I">以流程设计型岗位为目标求职</td><td data-page-node-id="PJolNFFB0F4oVqgOnKWMnX">用真实证据更新 ePortfolio，投递教学设计 / 教师发展 / 教育 AI 治理岗位并复盘面试反馈</td><td data-page-node-id="lkTc90TFDZ2usqXPLvF5Kj">更新版 ePortfolio + 岗位反馈记录</td></tr>
+      </tbody>
+    </table>
+    
+
+    <h3 data-page-node-id="cFJ9RJxDuxtn4fAjwx14GW">4.3 价值观与社会责任</h3>
+    <p data-page-node-id="YDJ30XhZCd3uxz8GYpA33B">我不认为效率是评价技术唯一的尺度。一个「更快」的流程若让青年教师失去成长路径、让学生无法知道评语由谁负责，其正当性就值得质疑<sup data-page-node-id="lmCW8csE9dzEERyXQNsBmf" class="ref">[3][8]</sup>。决定后果的是系统<strong data-page-node-id="tgD3S5x3u6OYGdS4MhAqR8">被怎样授权、由谁监督、收益如何分配</strong><sup data-page-node-id="dNmTf2tUCHFD5L2dCK8GNu" class="ref">[1]</sup></p>
+    
+  </section>
+
+</main>
+
+<!-- ============ 附录 ============ -->
+<div data-page-node-id="NEr5rnVdMEox6dWge98Yze" class="appendix" id="appendix">
+  <div data-page-node-id="zW7cbf6TDT0kwdLDHXsWGe" class="wrap">
+    <div data-page-node-id="tgV8AdLD4Qr2OgNFAs269W" class="sec-tag"><b data-page-node-id="ITv6ClCRXCef7uVlH0HZ7T"></b>附录 · Appendix</div>
+    <h2 data-page-node-id="8S0AFhfV3DTAzGxGVQCABk">声明与来源</h2>
+
+    
+
+    <h3 data-page-node-id="qq4AHXPpNHCUMifEge8CVB">生成式 AI 使用声明</h3>
+    <div data-page-node-id="RTfDaUlo9yE5swmRPHPuuO" class="card">
+      <p data-page-node-id="DS3T5KqSgw1lr0bW779giY" style="margin-top:0">本人如实声明本作品集在制作过程中使用了生成式 AI 辅助工具，具体范围如下：</p>
+      <table data-page-node-id="m1NC0ZStGHHltwGo2LCoID" class="tbl">
+        <thead data-page-node-id="tsATU4UOHEw6XakiZfYEeR"><tr data-page-node-id="MMTBWrFNTuKTBs2KdyOT78"><th data-page-node-id="YUK17eGO4mU1JtmS6VFQpf" style="width:26%">环节</th><th data-page-node-id="esGlZePPTxGhxnxXYZn84d" style="width:37%">AI 协助范围</th><th data-page-node-id="iTQWFyekYyGozEqnOcxSZf" style="width:37%">本人承担的工作（人机边界）</th></tr></thead>
+        <tbody data-page-node-id="KAXz2lnbtKBXXdv3kgc5h9">
+          <tr data-page-node-id="NNFGfvOwAKBw6FSepwHFvm"><td data-page-node-id="IF1W6xzc95EssOmLbmw0c2">资料与线索</td><td data-page-node-id="5gkrBk2kkxE7difZCZzGn5">检索公开报道、梳理高等教育行业案例线索、生成候选来源清单</td><td data-page-node-id="DHijTGVn6rXbom5pJGKHcs">判断来源可信度，区分一手 / 二手，逐条标注并核对；未采信无法核实的数字</td></tr>
+          <tr data-page-node-id="JTpDxbJu66LHGofW15ySaK"><td data-page-node-id="GPO66Fvb6xtE4YpxGkLN9A">结构与论述</td><td data-page-node-id="OqBQ5XOEyet7eTcIUDnqnz">协助组织章节结构、润色语句、压缩冗余表达</td><td data-page-node-id="y33mTKVYNOymwhYV2pbXWy">确定「高校教师」这一单一行业的选题、核心论点、理论透镜选择、因果链与机制设计；逐句复核并改写</td></tr>
+          <tr data-page-node-id="xyQq2AdHU8u8pb76vjPRDx"><td data-page-node-id="47aJ1ZX78Z17T1DY5jl762">多模态制品</td><td data-page-node-id="i1eMNdEzeOgptahK7XuItk">生成 SVG 图表代码、页面样式与响应式布局代码</td><td data-page-node-id="3RI4GrClXtyXJHLSnF2Jai">确定每张图要论证什么、职级与流程维度定义、图文互证关系；逐图校验渲染</td></tr>
+          <tr data-page-node-id="a5opCKguPhCxNIBmthrYlV"><td data-page-node-id="4yyfJdui1fSinBFI13GZCg">反思与结论</td><td data-page-node-id="crTtQOM6E4zmyVMpIvXqoD">提供结构化反思模型的框架与占位稿</td><td data-page-node-id="qc99Ya2k596qGnevdY5Brs"><strong data-page-node-id="Tjm2ypkqORbDD7JBkGcEtd">个人经历、认知转折与价值判断须由本人填写并确认</strong>；AI 未代写任何个人经历或伪造反思</td></tr>
+          <tr data-page-node-id="dyO62Jf4Ne3ASrCaqr72EV"></tr>
+        </tbody>
+      </table>
+      
+      
+      
+    </div>
+
+    
+    
+
+    <h3 data-page-node-id="MG3g6trNUG12b1zHxMxRC8">参考来源</h3>
+    <p data-page-node-id="VyHzEO7HZWfRmipWOcnSl2" class="ref" style="margin-top:-6px">标注说明：<span data-page-node-id="VXZIjVDc0LP6MtfVR7AeAX" class="tag ok">一手</span>机构 / 企业 / 监管官方发布；<span data-page-node-id="JUFLpG3CkIgy2RdueHLIcA" class="tag warn">二手·待核</span>媒体或行业分析转述，正式提交前需回溯原文；<span data-page-node-id="lybhMD9HtHqToMHDHO369D" class="tag">学术文献</span>经典理论与模型。检索日期：2026-11-22。凡无法核实的精确百分比，正文均已作模糊化处理。</p>
+    <ol data-page-node-id="2kk8qImccCmKuvVAfYfDZE" class="reflist">
+      <li data-page-node-id="0YvV1qYRiZFpgj21HdcPHI"><span data-page-node-id="73VG3cViSxoTj4zn9FTrKA" class="tag ok">一手</span>Brookings Institution, <em data-page-node-id="D6KS3w41nhdPTI939yehMI">We should all be Luddites</em>（技术转变的分配性、应监管「部署」而非仅「研发」的论点）。<a data-page-node-id="uOECWMRsABeLRfp8jgb0kv" href="https://www.brookings.edu/articles/we-should-all-be-luddites/" target="_blank" rel="noopener">brookings.edu</a></li>
+      <li data-page-node-id="34JUhYKZ4C5nKDe2ZJrVsT"><span data-page-node-id="M4vOzmRePDNJNrIu1G9u9B" class="tag ok">一手</span>Connecticut State Colleges and Universities 图书馆《Advanced AI: Deep Research Models &amp; Agentic Systems》LibGuide：智能体的自主性、规划、记忆与工具调用四特征，及 Elicit / Scite / Consensus 等科研智能体的教学科研用例；另见 OpenAI《A practical guide to building agents》(2025)。<a data-page-node-id="fIr1FmMVIea7Ci83xMF7NB" href="https://library.ctstate.edu/c.php?g=1451539&amp;p=10875730" target="_blank" rel="noopener">图书馆指南</a></li>
+      <li data-page-node-id="orA5G9pOufbQAtDiGQOzlf"><span data-page-node-id="PhyO3pfeAv2kvizvovaDLL" class="tag ok">一手</span>清华大学《清华大学人工智能教育应用指导原则》（2025-11）：五大原则（主体责任、合规诚信、数据安全、审慎思辨、公平包容）；教师对 AI 生成教学内容负责、课程开始须说明使用规范；研究生导师提供全过程监督；师生须依规披露；390+ 门课程试点、智能体学伴「清小搭」；调研全球 25 所高校 70 份指南。<a data-page-node-id="0nJf9gWEbU3lpK4aCrnG20" href="https://www.tsinghua.edu.cn/info/1182/122783.htm" target="_blank" rel="noopener">清华官网</a></li>
+      <li data-page-node-id="3VZ8R5fwpK9N8nR16EteBZ"><span data-page-node-id="8DphHXl6PXWDgHgL6Liiay" class="tag ok">一手</span>Arizona State University, <em data-page-node-id="laKP2sJaE11YuRrlrFOpAi">ASU and OpenAI expand collaboration</em>（2025-09/10）：ChatGPT Edu with GPT-5 对全体学生、教师、研究人员与职员免费开放，AI Innovation Challenge 累计近 700 个项目，校方自称「co-creators」而非单纯用户；企业协议确保对话与文件不用于训练 OpenAI 模型。<a data-page-node-id="fvsHGjjtIAgnC6mEnzDBNH" href="https://tech.asu.edu/features/asu-and-openai-expand-collaboration-scaling-ai" target="_blank" rel="noopener">ASU 官方</a></li>
+      <li data-page-node-id="0vkdUkjgvKBX8tOlzHQqWt"><span data-page-node-id="GVIUJwAb0JXb2u0zaO7W71" class="tag warn">二手·待核</span>中国社会科学网《「青椒」的职业苦恼与学术期待》（2025-09）：日均实际工作 10–12 小时、每周满负荷约 6 天、一半以上时间用于备课、至少一天处理行政事务；「非升即走」3+3 / 6 年考核。另见中青报《何时打破人文社科青年学者的论文考核困局》（2025-08）。<a data-page-node-id="vdSO7BEDGALMV9QpgW8Mu9" href="https://cssn.cn/skgz/bwyc/202509/t20250910_5914188.shtml" target="_blank" rel="noopener">中国社会科学网</a>；<strong data-page-node-id="Ox0XeF0T2N7aaHogWCGrWP">数字须回溯原报道</strong>。</li>
+      <li data-page-node-id="B86KvafWHeFMoEH0Om4WB5"><span data-page-node-id="JgaFq83X2reHhrcS7iEcpy" class="tag ok">一手</span>教育部等六部门《关于加强新时代高校青年教师队伍建设的指导意见》（2025-11）：减轻非教学科研负担、减少安排青年教师从事一般行政事务；破除「唯帽子、唯论文」、推行代表性成果评价、包容「慢科研」；职业发展导师制；强化聘期过程管理、反馈与指导。解读见 <a data-page-node-id="lHawyuPATt283c6l1I4MwS" href="https://edu.people.com.cn/BIG5/n1/2025/1119/c1006-40606851.html" target="_blank" rel="noopener">人民网教育频道</a>。</li>
+      <li data-page-node-id="6hH7c5KR9zJNRf2fmfbYcM"><span data-page-node-id="cJFjG1hOPZx0Hth9L5fe3y" class="tag">学术文献</span>俞国良《新世纪以来我国教师心理健康问题：检出率分析与应对》：大学教师心理不健康检出率 56.6%，睡眠 22.6%、强迫 22.3%、抑郁 21.3%、焦虑 18.6%；另有高校教职工内部调研转述（行政事务繁琐 45.81%、考核压力 39.76%、超八成下班后耗竭），<strong data-page-node-id="FVkN76l5Ps3pDEim1Iql1s">调研数字属二手转述，须回溯原报告</strong>。</li>
+      <li data-page-node-id="f10iwaALBiLWtNFVtA7t8g"><span data-page-node-id="aJPuAHy0Cv9mPEIFfl46M3" class="tag ok">一手</span>OECD, <em data-page-node-id="r1ejdJHSAvsic9XUyJb7xl">OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education</em>（2026-01-19, DOI 10.1787/062a7394-en）：TALIS 2024 显示 37% 初中教师已在工作中用 AI、57% 认为有助于写或改教案、72% 担忧学术诚信；「元认知懒惰」「虚假精通的幻觉」「学生变成被动消费者、教师变成监督者」；只看最终成果的评估模式失效、须转向过程导向；英格兰科学教师备课时间减少 31%；23 国指引中「责任」定义模糊。<a data-page-node-id="el7aIEMDWRz05M9ja7jdFB" href="https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html" target="_blank" rel="noopener">OECD 官方</a></li>
+      <li data-page-node-id="cZsvhfE0X48ntzJz7GBHQI"><span data-page-node-id="efBPVO6MXjQfFLCYw2luHR" class="tag ok">一手</span>《中华人民共和国学位法》第 37 条（2024-04-26 通过，2025-01-01 施行）：学位论文或实践成果存在代写、剽窃、伪造等学术不端，经学位评定委员会决议不授予或撤销学位；须告知事实理由、听取陈述申辩、可申请学术复核。<a data-page-node-id="gS8nXVZEerEIA9BCbn2LfK" href="https://edu.cctv.com/2024/04/28/ARTIlrjqpWz8ZJ9DpjeiwnVs240428.shtml" target="_blank" rel="noopener">央视网解读</a>；另见北京市人民政府《被「AI 查重」困住的大学生》（2026-07）：检测结果不得作为认定学术不端的唯一依据、须经学术委员会复核与学生申辩，多校对毕业论文设 20%–40% AI 率红线。<a data-page-node-id="FHTrSU3GEYWs2LgNKqGdPJ" href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202607/t20260721_4774560.html" target="_blank" rel="noopener">北京市政府</a>；复旦大学《关于在本科毕业论文（设计）中使用 AI 工具的规定（试行）》（2024 末）。</li>
+      <li data-page-node-id="iT4e9surxOeLrfGylml8Fx"><span data-page-node-id="pWVltBlc0OWYocvbX8aLmG" class="tag">学术文献</span>Autor, D. H. (2015). <em data-page-node-id="dNMWrOLdZBmgAaGY2gDfrt">Why Are There Still So Many Jobs? The History and Future of Workplace Automation.</em> Journal of Economic Perspectives, 29(3), 3–30.（任务重构 / 任务束视角）；技能偏向型技术进步（SBTC）与职业阶梯极化相关文献。</li>
+      <li data-page-node-id="RY6jPlJV0PB85tz8VPIjQd"><span data-page-node-id="h9JxxHKwzgvOnXef1ElvLg" class="tag">学术文献</span>Gibbs, G. (1988) 反思循环；Kolb, D. A. (1984) 经验学习；Deci &amp; Ryan 自我决定理论；Edmondson, A. (1999) 心理安全；Demerouti &amp; Bakker 工作要求—资源（JD-R）模型；Risko &amp; Gilbert (2016) 认知卸载；Gerlich (2025) AI 使用与批判性思维；Brynjolfsson et al. (2025) AI 与技能扩散。</li>
+      <li data-page-node-id="6wl2EA2xYL9Ft83kFez8Z3"><span data-page-node-id="ZlzF4w2Ed1XTO0bA4r9mRh" class="tag ok">一手</span>UNESCO《AI Competency Framework for Teachers》（2024，五领域）与《Guidance for Generative AI in Education and Research》（2023）；OECD《AI Literacy Framework》（2025-05，参与 / 创造 / 管理 / 设计四领域）；教育部等九部门《关于加快推进教育数字化的意见》（教办〔2025〕3 号，2025-04-16）：支持智能备课、课堂人机协同、学情智能分析，建设教育大模型、深化 AI 助推教师队伍建设、推动科研范式变革与「慕课出海」。<a data-page-node-id="Rqe1HqGt32TnFWbw6wOKUO" href="https://www.moe.gov.cn/fbh/live/2025/56808/mtbd/202504/t20250416_1187644.html" target="_blank" rel="noopener">教育部</a>；浙江工商大学研究生院《关于 2025–2026 学年第一学期助教岗位设置和聘任的通知》明确「入职三年内新任教师一般不配助教、鼓励教师使用 AI 助教」。<a data-page-node-id="TQRecTma3mUQcchPDJsRD4" href="https://yjs.zjsu.edu.cn/2025/0630/c3817a202510/page.htm" target="_blank" rel="noopener">校方通知</a></li>
+      <li data-page-node-id="GaECgOChCVuOCUb3PUzyWb"><span data-page-node-id="N0i2FHTiLCJ4p52IwF1u9y" class="tag warn">二手·待核</span>《面向 2035：基于我国学龄人口变动的高等教育资源需求预测及配置策略》、教育部《学龄人口变化，教育如何「顺势」而动》（2026）与麦可思《中国—世界高等教育趋势报告（2026）》：高教在校生规模约 2032 年达峰、2040 年前后大幅回落；2035 年前后波峰期相对 2023 年需增约 108.33 万名普通高校专任教师，2040 年需求减少约 83.75 万人；2024 年专任教师总量首次下降。<a data-page-node-id="GvsWVKeAHDv1GIGK637Abj" href="https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt03/lhjy/lhjj/lhjj_xlrk/" target="_blank" rel="noopener">教育部专题</a>；<strong data-page-node-id="2497Rp0E8Dbg0hHDMPMIQf">预测数字须回溯各原报告</strong>。</li>
+    </ol>
+
+    
+    
+  </div>
+</div>
+
+<footer data-page-node-id="9OBNgMuWRnUC62DvWuqfTu">
+  <div data-page-node-id="6SjzdjE64fzPHkNLj34vMq" class="wrap"><b data-page-node-id="9ACNe2chzNNcSemZAnwsQw">与智能体共事</b> · INT6140 个人数字化反思作品集&nbsp;</div>
+</footer>
+
+<script data-page-node-id="hs4aBDAEfaUSGVlj4Bi2vy" data-pnid-children="0PH1kYSy5or2u6rKSgL6dE">
+(function(){
+  /* 图表切换：每个 figure 独立作用域 */
+  document.querySelectorAll('.tabs').forEach(function(g){
+    var fig=g.closest('figure'); if(!fig) return;
+    var panes=Array.prototype.slice.call(fig.querySelectorAll('.pane'));
+    g.querySelectorAll('button').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        g.querySelectorAll('button').forEach(function(b){b.classList.remove('on');});
+        btn.classList.add('on');
+        var t=btn.dataset.target;
+        panes.forEach(function(p){
+          var ok=(p.id===t)||(p.id===t+'-dots')||(t==='radar-c'&&/-dots$/.test(p.id));
+          p.classList.toggle('on',ok);
+        });
+      });
+    });
+  });
+  /* 导航高亮 + 阅读进度 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('#nav a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function onScroll(){
+    var h=document.documentElement;
+    var total=h.scrollHeight-h.clientHeight;
+    var pct=total>0?(h.scrollTop/total*100):0;
+    var bar=document.getElementById('progress'); if(bar) bar.style.width=pct+'%';
+    var cur=-1;
+    var thr=Math.max(140,window.innerHeight*0.34);
+    secs.forEach(function(s,i){if(s.getBoundingClientRect().top<=thr) cur=i;});
+    if(cur<0) cur=0;
+    links.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+})();
+</script>
+
+
+
+</body></html>
